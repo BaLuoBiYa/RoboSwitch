@@ -31,37 +31,28 @@
         "name": "Schematic1",
         "board": "726296a3fc857a43",
         "source": "",
-        "version": "1796473333879",
-        "updateTime": 1796473333879
+        "version": "1796555862476",
+        "updateTime": 1796555862476
       }
     },
     "sheets": {
-      "fc23ecba253182b1": {
-        "uuid": "fc23ecba253182b1",
-        "title": "Switch",
-        "schematic_uuid": "10e01939007ac9d7",
-        "zIndex": 1,
-        "source": "",
-        "version": "1796473333225",
-        "updateTime": 1796473333225
-      },
       "5a79bbf22f857320": {
         "uuid": "5a79bbf22f857320",
         "title": "ELRS",
         "schematic_uuid": "10e01939007ac9d7",
         "zIndex": 3,
         "source": "",
-        "version": "1796471279012",
-        "updateTime": 1796471279012
+        "version": "1796555756926",
+        "updateTime": 1796555756926
       },
-      "c704358e72a37695": {
-        "uuid": "c704358e72a37695",
-        "title": "Power",
+      "fc23ecba253182b1": {
+        "uuid": "fc23ecba253182b1",
+        "title": "Switch",
         "schematic_uuid": "10e01939007ac9d7",
-        "zIndex": 4,
+        "zIndex": 1,
         "source": "",
-        "version": "1796473333879",
-        "updateTime": 1796473333879
+        "version": "1796555862476",
+        "updateTime": 1796555862476
       }
     },
     "pcbs": {
@@ -71,8 +62,8 @@
         "board": "726296a3fc857a43",
         "parent_uuid": "",
         "source": "",
-        "version": "1796475144690",
-        "updateTime": 1796475144690
+        "version": "1796555922226",
+        "updateTime": 1796555922226
       }
     },
     "panels": {
