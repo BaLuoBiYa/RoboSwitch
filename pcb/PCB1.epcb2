@@ -1934,6 +1934,42 @@
 {"type":"ATTR","ticket":15,"id":"e10"}||{"partId":"SS34_C9900023345.1","groupId":"","locked":false,"zIndex":10,"parentId":"e9","key":"Pin Name","value":"A","keyVisible":false,"valueVisible":false,"x":2,"y":-4.91498,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"RIGHT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
 {"type":"ATTR","ticket":16,"id":"e11"}||{"partId":"SS34_C9900023345.1","groupId":"","locked":false,"zIndex":11,"parentId":"e9","key":"Pin Number","value":"2","keyVisible":false,"valueVisible":false,"x":11,"y":-0.91498,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
 {"type":"ATTR","ticket":17,"id":"e12"}||{"partId":"SS34_C9900023345.1","groupId":"","locked":false,"zIndex":12,"parentId":"e9","key":"Pin Type","value":"Undefined","keyVisible":false,"valueVisible":false,"x":20,"y":0,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":null,"italic":null,"fontWeight":null,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"DOCHEAD","ticket":1095872}||{"docType":"SYMBOL","client":"dee377284d748b4a","uuid":"9c369f0516e031d9","updateTime":1796568668907,"version":"1652432126000","editVersion":"4.1.126","user":{}}|
+{"type":"META","ticket":1095871,"id":"META"}||{"title":"LED_R","description":"","tags":["光电器件","发光二极管"],"docType":2,"source":"c23be017b6634dc197de650ddc68ca1d|0819f05c4eef4c71ace90d822a990e87"}|
+{"type":"CANVAS","ticket":1,"id":"CANVAS"}||{"originX":0,"originY":0,"yAxisDirection":"up"}|
+{"type":"PART","ticket":2,"id":"LED_R.1"}||{"BBOX":[-5,21,12,-7],"title":"LED_R.1"}|
+{"type":"ELE_PLACEHOLDER","ticket":3,"id":"placeholder1"}||{"dataType":"ATTR","max":44}|
+{"type":"ATTR","ticket":4,"id":"e45"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":1,"parentId":"","key":"Designator","value":"","keyVisible":false,"valueVisible":false,"x":-20,"y":-20,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":10,"strikeout":null,"underline":null,"italic":null,"fontWeight":null,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ELE_PLACEHOLDER","ticket":5,"id":"placeholder2"}||{"dataType":"ATTR","max":1}|
+{"type":"ATTR","ticket":6,"id":"e47"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":2,"parentId":"","key":"Symbol","value":"","keyVisible":false,"valueVisible":false,"x":-15,"y":-15,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":null,"italic":null,"fontWeight":null,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":7,"id":"e48"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":3,"parentId":"","key":"Device","value":"","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":"#000080","fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":null,"italic":null,"fontWeight":null,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":8,"id":"e49"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":4,"parentId":"","key":"Convert to PCB","value":"","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":"#000080","fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":null,"italic":null,"fontWeight":null,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":9,"id":"e50"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":5,"parentId":"","key":"Add into BOM","value":"","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":"#000080","fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":null,"italic":null,"fontWeight":null,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":10,"id":"e51"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":6,"parentId":"","key":"Supplier Footprint","value":"","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":"#000080","fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":null,"italic":null,"fontWeight":null,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":11,"id":"e52"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":7,"parentId":"","key":"Footprint","value":"","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":"#000080","fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":null,"italic":null,"fontWeight":null,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":12,"id":"e53"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":8,"parentId":"","key":"3D Model","value":"","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":"#000080","fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":null,"italic":null,"fontWeight":null,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":13,"id":"e54"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":9,"parentId":"","key":"3D Model Title","value":"","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":"#000080","fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":null,"italic":null,"fontWeight":null,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":14,"id":"e55"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":10,"parentId":"","key":"3D Model Transform","value":"","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":"#000080","fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":null,"italic":null,"fontWeight":null,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":15,"id":"e56"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":11,"parentId":"","key":"Supplier Part","value":"","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":"#000080","fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":null,"italic":null,"fontWeight":null,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":16,"id":"e57"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":12,"parentId":"","key":"JLCPCB Part Class","value":"","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":"#000080","fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":null,"italic":null,"fontWeight":null,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":17,"id":"e58"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":13,"parentId":"","key":"Description","value":"","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":"#000080","fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":null,"italic":null,"fontWeight":null,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ELE_PLACEHOLDER","ticket":18,"id":"placeholder3"}||{"dataType":"PIN","max":14}|
+{"type":"PIN","ticket":19,"id":"e15"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":14,"display":true,"x":20,"y":0,"length":15,"rotation":180,"color":null,"pinShape":"NONE","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":20,"id":"e16"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":15,"parentId":"e15","key":"Pin Name","value":"C","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":false,"italic":false,"fontWeight":false,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":21,"id":"e19"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":16,"parentId":"e15","key":"Pin Number","value":"1","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":false,"italic":false,"fontWeight":false,"align":"RIGHT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":22,"id":"e24"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":17,"parentId":"e15","key":"Pin Type","value":"IN","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":null,"italic":null,"fontWeight":null,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ELE_PLACEHOLDER","ticket":23,"id":"placeholder4"}||{"dataType":"PIN","max":11}|
+{"type":"PIN","ticket":24,"id":"e27"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":18,"display":true,"x":-20,"y":0,"length":15,"rotation":0,"color":null,"pinShape":"NONE","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":25,"id":"e28"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":19,"parentId":"e27","key":"Pin Name","value":"A","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":false,"italic":false,"fontWeight":false,"align":"RIGHT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":26,"id":"e31"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":20,"parentId":"e27","key":"Pin Number","value":"2","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":false,"italic":false,"fontWeight":false,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ATTR","ticket":27,"id":"e36"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":21,"parentId":"e27","key":"Pin Type","value":"IN","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"strikeout":null,"underline":null,"italic":null,"fontWeight":null,"align":"LEFT_BOTTOM","version":"2.0","yAxisDirection":"up"}|
+{"type":"ELE_PLACEHOLDER","ticket":28,"id":"placeholder5"}||{"dataType":"POLY","max":38}|
+{"type":"POLY","ticket":29,"id":"e39"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":22,"points":[{"x":5,"y":-7},{"x":5,"y":7}],"closed":false,"strokeColor":null,"strokeStyle":null,"fillColor":null,"strokeWidth":null,"fillStyle":null,"startShape":null,"endShape":null,"yAxisDirection":"up"}|
+{"type":"POLY","ticket":30,"id":"e40"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":23,"points":[{"x":-5,"y":-6},{"x":5,"y":0},{"x":-5,"y":7},{"x":-5,"y":-6}],"closed":true,"strokeColor":null,"strokeStyle":null,"fillColor":"#FF0000","strokeWidth":null,"fillStyle":null,"startShape":null,"endShape":null,"yAxisDirection":"up"}|
+{"type":"POLY","ticket":31,"id":"e41"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":24,"points":[{"x":8,"y":21},{"x":4,"y":19},{"x":6,"y":17},{"x":8,"y":21}],"closed":true,"strokeColor":null,"strokeStyle":null,"fillColor":"#FF0000","strokeWidth":null,"fillStyle":null,"startShape":null,"endShape":null,"yAxisDirection":"up"}|
+{"type":"POLY","ticket":32,"id":"e42"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":25,"points":[{"x":12,"y":17},{"x":8,"y":15},{"x":10,"y":13},{"x":12,"y":17}],"closed":true,"strokeColor":null,"strokeStyle":null,"fillColor":"#FF0000","strokeWidth":null,"fillStyle":null,"startShape":null,"endShape":null,"yAxisDirection":"up"}|
+{"type":"POLY","ticket":33,"id":"e43"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":26,"points":[{"x":1,"y":14},{"x":5,"y":18}],"closed":false,"strokeColor":null,"strokeStyle":null,"fillColor":null,"strokeWidth":null,"fillStyle":null,"startShape":null,"endShape":null,"yAxisDirection":"up"}|
+{"type":"POLY","ticket":34,"id":"e44"}||{"partId":"LED_R.1","groupId":"","locked":false,"zIndex":27,"points":[{"x":5,"y":10},{"x":9,"y":14}],"closed":false,"strokeColor":null,"strokeStyle":null,"fillColor":null,"strokeWidth":null,"fillStyle":null,"startShape":null,"endShape":null,"yAxisDirection":"up"}|
 {"type":"DOCHEAD","ticket":253}||{"docType":"FOOTPRINT","client":"047df9b25e4c2ed7","uuid":"d45537c870038d89","updateTime":1796468639898,"version":"1781065311000","editVersion":"4.1.126","user":{}}|
 {"type":"META","ticket":252,"id":"META"}||{"title":"COMM-SMD_56P-L36.1-W18.7-P1.4-BR","description":"","tags":["COMM-SMD"],"source":"16ed5f0bb7224ec3b22665254fcc870d|0819f05c4eef4c71ace90d822a990e87"}|
 {"type":"CANVAS","ticket":1,"id":"CANVAS"}||{"originX":0,"originY":0,"unit":"mm","gridXSize":55.118,"gridYSize":55.118,"snapXSize":55.118,"snapYSize":55.118,"altSnapXSize":1,"altSnapYSize":1,"gridType":"NONE","multiGridType":"NONE","multiGridRatio":5,"highlightValue":0.5,"layerBrightness":"NORMAL"}|
@@ -4111,6 +4147,180 @@
 {"type":"ATTR","ticket":45,"id":"e17"}||{"groupId":0,"parentId":"","layerId":3,"x":null,"y":null,"key":"Footprint","value":"SMA_L4.3-W2.6-LS5.0-RD","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":67.5,"strokeWidth":6,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":17}|
 {"type":"ATTR","ticket":46,"id":"e18"}||{"groupId":0,"parentId":"","layerId":3,"x":null,"y":null,"key":"Designator","value":"U?","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":67.5,"strokeWidth":6,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":18}|
 {"type":"NET","ticket":47,"id":"[\"NET\",\"\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
+{"type":"DOCHEAD","ticket":1095873}||{"docType":"FOOTPRINT","client":"dee377284d748b4a","uuid":"1eeacfb60d56e509","updateTime":1796568668988,"version":"1670466657000","editVersion":"4.1.126","user":{}}|
+{"type":"META","ticket":1095872,"id":"META"}||{"title":"LED_0603","description":"","tags":[],"source":"78aca475123941b7aea1e11e170ac742|0819f05c4eef4c71ace90d822a990e87"}|
+{"type":"CANVAS","ticket":1,"id":"CANVAS"}||{"originX":0,"originY":0,"unit":"mm","gridXSize":5,"gridYSize":5,"snapXSize":5,"snapYSize":5,"altSnapXSize":5,"altSnapYSize":5,"gridType":"OUTLETS","multiGridType":"NONE","highlightValue":0.5,"layerBrightness":"NORMAL"}|
+{"type":"LAYER","ticket":2,"id":"[\"LAYER\",1]"}||{"layerType":"TOP","layerName":"Top Layer","use":true,"show":true,"locked":false,"activeColor":"#ff0000","activateTransparency":1,"inactiveColor":"#ff0000","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":3,"id":"[\"LAYER\",2]"}||{"layerType":"BOTTOM","layerName":"Bottom Layer","use":true,"show":true,"locked":false,"activeColor":"#0000ff","activateTransparency":1,"inactiveColor":"#0000ff","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":4,"id":"[\"LAYER\",3]"}||{"layerType":"TOP_SILK","layerName":"Top Silkscreen Layer","use":true,"show":true,"locked":false,"activeColor":"#ffcc00","activateTransparency":1,"inactiveColor":"#ffcc00","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":5,"id":"[\"LAYER\",4]"}||{"layerType":"BOT_SILK","layerName":"Bottom Silkscreen Layer","use":true,"show":true,"locked":false,"activeColor":"#66cc33","activateTransparency":1,"inactiveColor":"#66cc33","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":6,"id":"[\"LAYER\",5]"}||{"layerType":"TOP_SOLDER_MASK","layerName":"Top Solder Mask Layer","use":true,"show":true,"locked":false,"activeColor":"#800080","activateTransparency":0.7,"inactiveColor":"#800080","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":7,"id":"[\"LAYER\",6]"}||{"layerType":"BOT_SOLDER_MASK","layerName":"Bottom Solder Mask Layer","use":true,"show":true,"locked":false,"activeColor":"#aa00ff","activateTransparency":0.7,"inactiveColor":"#aa00ff","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":8,"id":"[\"LAYER\",7]"}||{"layerType":"TOP_PASTE_MASK","layerName":"Top Paste Mask Layer","use":true,"show":true,"locked":false,"activeColor":"#808080","activateTransparency":1,"inactiveColor":"#808080","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":9,"id":"[\"LAYER\",8]"}||{"layerType":"BOT_PASTE_MASK","layerName":"Bottom Paste Mask Layer","use":true,"show":true,"locked":false,"activeColor":"#800000","activateTransparency":1,"inactiveColor":"#800000","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":10,"id":"[\"LAYER\",9]"}||{"layerType":"TOP_ASSEMBLY","layerName":"Top Assembly Layer","use":true,"show":true,"locked":false,"activeColor":"#33cc99","activateTransparency":1,"inactiveColor":"#33cc99","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":11,"id":"[\"LAYER\",10]"}||{"layerType":"BOT_ASSEMBLY","layerName":"Bottom Assembly Layer","use":true,"show":true,"locked":false,"activeColor":"#5555ff","activateTransparency":1,"inactiveColor":"#5555ff","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":12,"id":"[\"LAYER\",11]"}||{"layerType":"OUTLINE","layerName":"Board Outline Layer","use":true,"show":true,"locked":false,"activeColor":"#ff00ff","activateTransparency":1,"inactiveColor":"#ff00ff","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":13,"id":"[\"LAYER\",12]"}||{"layerType":"MULTI","layerName":"Multi-Layer","use":true,"show":true,"locked":false,"activeColor":"#c0c0c0","activateTransparency":1,"inactiveColor":"#c0c0c0","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":14,"id":"[\"LAYER\",13]"}||{"layerType":"DOCUMENT","layerName":"Document Layer","use":true,"show":true,"locked":false,"activeColor":"#ffffff","activateTransparency":1,"inactiveColor":"#ffffff","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":15,"id":"[\"LAYER\",14]"}||{"layerType":"MECHANICAL","layerName":"Mechanical Layer","use":true,"show":true,"locked":false,"activeColor":"#f022f0","activateTransparency":1,"inactiveColor":"#f022f0","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":16,"id":"[\"LAYER\",15]"}||{"layerType":"SIGNAL","layerName":"Inner1","use":false,"show":false,"locked":false,"activeColor":"#999966","activateTransparency":1,"inactiveColor":"#999966","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":17,"id":"[\"LAYER\",16]"}||{"layerType":"SIGNAL","layerName":"Inner2","use":false,"show":false,"locked":false,"activeColor":"#008000","activateTransparency":1,"inactiveColor":"#008000","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":18,"id":"[\"LAYER\",17]"}||{"layerType":"SIGNAL","layerName":"Inner3","use":false,"show":false,"locked":false,"activeColor":"#00ff00","activateTransparency":1,"inactiveColor":"#007f00","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":19,"id":"[\"LAYER\",18]"}||{"layerType":"SIGNAL","layerName":"Inner4","use":false,"show":false,"locked":false,"activeColor":"#bc8e00","activateTransparency":1,"inactiveColor":"#5e4700","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":20,"id":"[\"LAYER\",19]"}||{"layerType":"SIGNAL","layerName":"Inner5","use":false,"show":false,"locked":false,"activeColor":"#70dbfa","activateTransparency":1,"inactiveColor":"#386d7d","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":21,"id":"[\"LAYER\",20]"}||{"layerType":"SIGNAL","layerName":"Inner6","use":false,"show":false,"locked":false,"activeColor":"#00cc66","activateTransparency":1,"inactiveColor":"#006633","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":22,"id":"[\"LAYER\",21]"}||{"layerType":"SIGNAL","layerName":"Inner7","use":false,"show":false,"locked":false,"activeColor":"#9966ff","activateTransparency":1,"inactiveColor":"#4c337f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":23,"id":"[\"LAYER\",22]"}||{"layerType":"SIGNAL","layerName":"Inner8","use":false,"show":false,"locked":false,"activeColor":"#800080","activateTransparency":1,"inactiveColor":"#400040","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":24,"id":"[\"LAYER\",23]"}||{"layerType":"SIGNAL","layerName":"Inner9","use":false,"show":false,"locked":false,"activeColor":"#008080","activateTransparency":1,"inactiveColor":"#004040","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":25,"id":"[\"LAYER\",24]"}||{"layerType":"SIGNAL","layerName":"Inner10","use":false,"show":false,"locked":false,"activeColor":"#15935f","activateTransparency":1,"inactiveColor":"#a.492f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":26,"id":"[\"LAYER\",25]"}||{"layerType":"SIGNAL","layerName":"Inner11","use":false,"show":false,"locked":false,"activeColor":"#000080","activateTransparency":1,"inactiveColor":"#000040","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":27,"id":"[\"LAYER\",26]"}||{"layerType":"SIGNAL","layerName":"Inner12","use":false,"show":false,"locked":false,"activeColor":"#00b400","activateTransparency":1,"inactiveColor":"#005a00","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":28,"id":"[\"LAYER\",27]"}||{"layerType":"SIGNAL","layerName":"Inner13","use":false,"show":false,"locked":false,"activeColor":"#2e4756","activateTransparency":1,"inactiveColor":"#17232b","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":29,"id":"[\"LAYER\",28]"}||{"layerType":"SIGNAL","layerName":"Inner14","use":false,"show":false,"locked":false,"activeColor":"#99842f","activateTransparency":1,"inactiveColor":"#4c4217","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":30,"id":"[\"LAYER\",29]"}||{"layerType":"SIGNAL","layerName":"Inner15","use":false,"show":false,"locked":false,"activeColor":"#ffffaa","activateTransparency":1,"inactiveColor":"#7f7f55","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":31,"id":"[\"LAYER\",30]"}||{"layerType":"SIGNAL","layerName":"Inner16","use":false,"show":false,"locked":false,"activeColor":"#99842f","activateTransparency":1,"inactiveColor":"#4c4217","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":32,"id":"[\"LAYER\",31]"}||{"layerType":"SIGNAL","layerName":"Inner17","use":false,"show":false,"locked":false,"activeColor":"#2e4756","activateTransparency":1,"inactiveColor":"#17232b","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":33,"id":"[\"LAYER\",32]"}||{"layerType":"SIGNAL","layerName":"Inner18","use":false,"show":false,"locked":false,"activeColor":"#3535ff","activateTransparency":1,"inactiveColor":"#1a1a7f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":34,"id":"[\"LAYER\",33]"}||{"layerType":"SIGNAL","layerName":"Inner19","use":false,"show":false,"locked":false,"activeColor":"#8000bc","activateTransparency":1,"inactiveColor":"#40005e","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":35,"id":"[\"LAYER\",34]"}||{"layerType":"SIGNAL","layerName":"Inner20","use":false,"show":false,"locked":false,"activeColor":"#43ae5f","activateTransparency":1,"inactiveColor":"#21572f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":36,"id":"[\"LAYER\",35]"}||{"layerType":"SIGNAL","layerName":"Inner21","use":false,"show":false,"locked":false,"activeColor":"#c3ecce","activateTransparency":1,"inactiveColor":"#617667","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":37,"id":"[\"LAYER\",36]"}||{"layerType":"SIGNAL","layerName":"Inner22","use":false,"show":false,"locked":false,"activeColor":"#728978","activateTransparency":1,"inactiveColor":"#39443c","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":38,"id":"[\"LAYER\",37]"}||{"layerType":"SIGNAL","layerName":"Inner23","use":false,"show":false,"locked":false,"activeColor":"#39503f","activateTransparency":1,"inactiveColor":"#1c281f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":39,"id":"[\"LAYER\",38]"}||{"layerType":"SIGNAL","layerName":"Inner24","use":false,"show":false,"locked":false,"activeColor":"#0c715d","activateTransparency":1,"inactiveColor":"#06382e","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":40,"id":"[\"LAYER\",39]"}||{"layerType":"SIGNAL","layerName":"Inner25","use":false,"show":false,"locked":false,"activeColor":"#5a8a80","activateTransparency":1,"inactiveColor":"#2d4540","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":41,"id":"[\"LAYER\",40]"}||{"layerType":"SIGNAL","layerName":"Inner26","use":false,"show":false,"locked":false,"activeColor":"#2b937e","activateTransparency":1,"inactiveColor":"#15493f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":42,"id":"[\"LAYER\",41]"}||{"layerType":"SIGNAL","layerName":"Inner27","use":false,"show":false,"locked":false,"activeColor":"#23999d","activateTransparency":1,"inactiveColor":"#114c4e","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":43,"id":"[\"LAYER\",42]"}||{"layerType":"SIGNAL","layerName":"Inner28","use":false,"show":false,"locked":false,"activeColor":"#45b4e3","activateTransparency":1,"inactiveColor":"#225a71","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":44,"id":"[\"LAYER\",43]"}||{"layerType":"SIGNAL","layerName":"Inner29","use":false,"show":false,"locked":false,"activeColor":"#215da1","activateTransparency":1,"inactiveColor":"#102e50","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":45,"id":"[\"LAYER\",44]"}||{"layerType":"SIGNAL","layerName":"Inner30","use":false,"show":false,"locked":false,"activeColor":"#4564d7","activateTransparency":1,"inactiveColor":"#22326b","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":46,"id":"[\"LAYER\",45]"}||{"layerType":"SIGNAL","layerName":"Inner31","use":false,"show":false,"locked":false,"activeColor":"#6969e9","activateTransparency":1,"inactiveColor":"#343474","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":47,"id":"[\"LAYER\",46]"}||{"layerType":"SIGNAL","layerName":"Inner32","use":false,"show":false,"locked":false,"activeColor":"#9069e9","activateTransparency":1,"inactiveColor":"#483474","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":48,"id":"[\"LAYER\",47]"}||{"layerType":"HOLE","layerName":"Hole Layer","use":true,"show":true,"locked":false,"activeColor":"#222222","activateTransparency":1,"inactiveColor":"#222222","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":49,"id":"[\"LAYER\",48]"}||{"layerType":"COMPONENT_SHAPE","layerName":"Component Shape Layer","use":true,"show":false,"locked":false,"activeColor":"#00cccc","activateTransparency":1,"inactiveColor":"#006666","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":50,"id":"[\"LAYER\",49]"}||{"layerType":"COMPONENT_MARKING","layerName":"Component Marking Layer","use":true,"show":false,"locked":false,"activeColor":"#66ffcc","activateTransparency":1,"inactiveColor":"#337f66","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":51,"id":"[\"LAYER\",50]"}||{"layerType":"PIN_SOLDERING","layerName":"Pin Soldering Layer","use":true,"show":false,"locked":false,"activeColor":"#cc9999","activateTransparency":1,"inactiveColor":"#664c4c","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":52,"id":"[\"LAYER\",51]"}||{"layerType":"PIN_FLOATING","layerName":"Pin Floating Layer","use":true,"show":false,"locked":false,"activeColor":"#ff99ff","activateTransparency":1,"inactiveColor":"#7f4c7f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":53,"id":"[\"LAYER\",52]"}||{"layerType":"COMPONENT_MODEL","layerName":"Component Model Layer","use":false,"show":false,"locked":false,"activeColor":"#ffffff","activateTransparency":1,"inactiveColor":"#7f7f7f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":54,"id":"[\"LAYER\",53]"}||{"layerType":"3D_SHELL_OUTLINE","layerName":"3D Shell Outline Layer","use":true,"show":true,"locked":false,"activeColor":"#66ff99","activateTransparency":1,"inactiveColor":"#337f4c","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":55,"id":"[\"LAYER\",54]"}||{"layerType":"3D_SHELL_TOP","layerName":"3D Shell Top Layer","use":true,"show":true,"locked":false,"activeColor":"#ffccff","activateTransparency":1,"inactiveColor":"#7f667f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":56,"id":"[\"LAYER\",55]"}||{"layerType":"3D_SHELL_BOTTOM","layerName":"3D Shell Bottom Layer","use":true,"show":true,"locked":false,"activeColor":"#0066cc","activateTransparency":1,"inactiveColor":"#003366","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":57,"id":"[\"LAYER\",56]"}||{"layerType":"DRILL_DRAWING","layerName":"Drill Drawing Layer","use":true,"show":true,"locked":false,"activeColor":"#99ffff","activateTransparency":1,"inactiveColor":"#99ffff","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":58,"id":"[\"LAYER\",57]"}||{"layerType":"OTHER","layerName":"Ratline Layer","use":true,"show":true,"locked":true,"activeColor":"#6464ff","activateTransparency":1,"inactiveColor":"#32327f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":59,"id":"[\"LAYER\",71]"}||{"layerType":"CUSTOM","layerName":"Custom1","use":false,"show":false,"locked":false,"activeColor":"#9069e9","activateTransparency":1,"inactiveColor":"#483474","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":60,"id":"[\"LAYER\",72]"}||{"layerType":"CUSTOM","layerName":"Custom2","use":false,"show":false,"locked":false,"activeColor":"#6969e9","activateTransparency":1,"inactiveColor":"#343474","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":61,"id":"[\"LAYER\",73]"}||{"layerType":"CUSTOM","layerName":"Custom3","use":false,"show":false,"locked":false,"activeColor":"#4564d7","activateTransparency":1,"inactiveColor":"#22326b","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":62,"id":"[\"LAYER\",74]"}||{"layerType":"CUSTOM","layerName":"Custom4","use":false,"show":false,"locked":false,"activeColor":"#215da1","activateTransparency":1,"inactiveColor":"#102e50","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":63,"id":"[\"LAYER\",75]"}||{"layerType":"CUSTOM","layerName":"Custom5","use":false,"show":false,"locked":false,"activeColor":"#45b4e3","activateTransparency":1,"inactiveColor":"#225a71","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":64,"id":"[\"LAYER\",76]"}||{"layerType":"CUSTOM","layerName":"Custom6","use":false,"show":false,"locked":false,"activeColor":"#23999d","activateTransparency":1,"inactiveColor":"#114c4e","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":65,"id":"[\"LAYER\",77]"}||{"layerType":"CUSTOM","layerName":"Custom7","use":false,"show":false,"locked":false,"activeColor":"#2b937e","activateTransparency":1,"inactiveColor":"#15493f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":66,"id":"[\"LAYER\",78]"}||{"layerType":"CUSTOM","layerName":"Custom8","use":false,"show":false,"locked":false,"activeColor":"#5a8a80","activateTransparency":1,"inactiveColor":"#2d4540","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":67,"id":"[\"LAYER\",79]"}||{"layerType":"CUSTOM","layerName":"Custom9","use":false,"show":false,"locked":false,"activeColor":"#0c715d","activateTransparency":1,"inactiveColor":"#06382e","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":68,"id":"[\"LAYER\",80]"}||{"layerType":"CUSTOM","layerName":"Custom10","use":false,"show":false,"locked":false,"activeColor":"#39503f","activateTransparency":1,"inactiveColor":"#1c281f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":69,"id":"[\"LAYER\",81]"}||{"layerType":"CUSTOM","layerName":"Custom11","use":false,"show":false,"locked":false,"activeColor":"#728978","activateTransparency":1,"inactiveColor":"#39443c","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":70,"id":"[\"LAYER\",82]"}||{"layerType":"CUSTOM","layerName":"Custom12","use":false,"show":false,"locked":false,"activeColor":"#c3ecce","activateTransparency":1,"inactiveColor":"#617667","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":71,"id":"[\"LAYER\",83]"}||{"layerType":"CUSTOM","layerName":"Custom13","use":false,"show":false,"locked":false,"activeColor":"#43ae5f","activateTransparency":1,"inactiveColor":"#21572f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":72,"id":"[\"LAYER\",84]"}||{"layerType":"CUSTOM","layerName":"Custom14","use":false,"show":false,"locked":false,"activeColor":"#8000bc","activateTransparency":1,"inactiveColor":"#40005e","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":73,"id":"[\"LAYER\",85]"}||{"layerType":"CUSTOM","layerName":"Custom15","use":false,"show":false,"locked":false,"activeColor":"#3535ff","activateTransparency":1,"inactiveColor":"#1a1a7f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":74,"id":"[\"LAYER\",86]"}||{"layerType":"CUSTOM","layerName":"Custom16","use":false,"show":false,"locked":false,"activeColor":"#2e4756","activateTransparency":1,"inactiveColor":"#17232b","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":75,"id":"[\"LAYER\",87]"}||{"layerType":"CUSTOM","layerName":"Custom17","use":false,"show":false,"locked":false,"activeColor":"#99842f","activateTransparency":1,"inactiveColor":"#4c4217","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":76,"id":"[\"LAYER\",88]"}||{"layerType":"CUSTOM","layerName":"Custom18","use":false,"show":false,"locked":false,"activeColor":"#ffffaa","activateTransparency":1,"inactiveColor":"#7f7f55","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":77,"id":"[\"LAYER\",89]"}||{"layerType":"CUSTOM","layerName":"Custom19","use":false,"show":false,"locked":false,"activeColor":"#99842f","activateTransparency":1,"inactiveColor":"#4c4217","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":78,"id":"[\"LAYER\",90]"}||{"layerType":"CUSTOM","layerName":"Custom20","use":false,"show":false,"locked":false,"activeColor":"#2e4756","activateTransparency":1,"inactiveColor":"#17232b","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":79,"id":"[\"LAYER\",91]"}||{"layerType":"CUSTOM","layerName":"Custom21","use":false,"show":false,"locked":false,"activeColor":"#00b400","activateTransparency":1,"inactiveColor":"#005a00","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":80,"id":"[\"LAYER\",92]"}||{"layerType":"CUSTOM","layerName":"Custom22","use":false,"show":false,"locked":false,"activeColor":"#000080","activateTransparency":1,"inactiveColor":"#000040","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":81,"id":"[\"LAYER\",93]"}||{"layerType":"CUSTOM","layerName":"Custom23","use":false,"show":false,"locked":false,"activeColor":"#15935f","activateTransparency":1,"inactiveColor":"#a.492f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":82,"id":"[\"LAYER\",94]"}||{"layerType":"CUSTOM","layerName":"Custom24","use":false,"show":false,"locked":false,"activeColor":"#008080","activateTransparency":1,"inactiveColor":"#004040","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":83,"id":"[\"LAYER\",95]"}||{"layerType":"CUSTOM","layerName":"Custom25","use":false,"show":false,"locked":false,"activeColor":"#800080","activateTransparency":1,"inactiveColor":"#400040","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":84,"id":"[\"LAYER\",96]"}||{"layerType":"CUSTOM","layerName":"Custom26","use":false,"show":false,"locked":false,"activeColor":"#9966ff","activateTransparency":1,"inactiveColor":"#4c337f","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":85,"id":"[\"LAYER\",97]"}||{"layerType":"CUSTOM","layerName":"Custom27","use":false,"show":false,"locked":false,"activeColor":"#00cc66","activateTransparency":1,"inactiveColor":"#006633","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":86,"id":"[\"LAYER\",98]"}||{"layerType":"CUSTOM","layerName":"Custom28","use":false,"show":false,"locked":false,"activeColor":"#70dbfa","activateTransparency":1,"inactiveColor":"#386d7d","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":87,"id":"[\"LAYER\",99]"}||{"layerType":"CUSTOM","layerName":"Custom29","use":false,"show":false,"locked":false,"activeColor":"#bc8e00","activateTransparency":1,"inactiveColor":"#5e4700","inactiveTransparency":0.5}|
+{"type":"LAYER","ticket":88,"id":"[\"LAYER\",100]"}||{"layerType":"CUSTOM","layerName":"Custom30","use":false,"show":false,"locked":false,"activeColor":"#00ff00","activateTransparency":1,"inactiveColor":"#007f00","inactiveTransparency":0.5}|
+{"type":"ACTIVE_LAYER","ticket":89,"id":"ACTIVE_LAYER"}||{"layerId":1}|
+{"type":"NET","ticket":90,"id":"[\"NET\",\"\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
+{"type":"PRIMITIVE","ticket":91,"id":"[\"PRIMITIVE\",\"ALL\"]"}||{"display":true,"pick":false}|
+{"type":"PRIMITIVE","ticket":92,"id":"[\"PRIMITIVE\",\"COMPONENT\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":93,"id":"[\"PRIMITIVE\",\"PROPERTY\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":94,"id":"[\"PRIMITIVE\",\"COMPONENTSILK\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":95,"id":"[\"PRIMITIVE\",\"TRACK\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":96,"id":"[\"PRIMITIVE\",\"VIA\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":97,"id":"[\"PRIMITIVE\",\"TESTPOINT\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":98,"id":"[\"PRIMITIVE\",\"PAD\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":99,"id":"[\"PRIMITIVE\",\"PADSPAIR\"]"}||{"display":true,"pick":false}|
+{"type":"PRIMITIVE","ticket":100,"id":"[\"PRIMITIVE\",\"NETWORK\"]"}||{"display":true,"pick":false}|
+{"type":"PRIMITIVE","ticket":101,"id":"[\"PRIMITIVE\",\"SUTUREHOLE\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":102,"id":"[\"PRIMITIVE\",\"TEARDROP\"]"}||{"display":true,"pick":false}|
+{"type":"PRIMITIVE","ticket":103,"id":"[\"PRIMITIVE\",\"RATLINE\"]"}||{"display":false,"pick":false}|
+{"type":"PRIMITIVE","ticket":104,"id":"[\"PRIMITIVE\",\"GROUP\"]"}||{"display":true,"pick":false}|
+{"type":"PRIMITIVE","ticket":105,"id":"[\"PRIMITIVE\",\"TEXT\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":106,"id":"[\"PRIMITIVE\",\"IMAGE\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":107,"id":"[\"PRIMITIVE\",\"PICTURE\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":108,"id":"[\"PRIMITIVE\",\"DIMENSION\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":109,"id":"[\"PRIMITIVE\",\"BOARDOUTLINE\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":110,"id":"[\"PRIMITIVE\",\"SLOTREGION\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":111,"id":"[\"PRIMITIVE\",\"FILLREGIEN\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":112,"id":"[\"PRIMITIVE\",\"COPPEROUTLINE\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":113,"id":"[\"PRIMITIVE\",\"COPPERFILLED\"]"}||{"display":true,"pick":false}|
+{"type":"PRIMITIVE","ticket":114,"id":"[\"PRIMITIVE\",\"PROHIBITEDREGION\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":115,"id":"[\"PRIMITIVE\",\"LINE\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":116,"id":"[\"PRIMITIVE\",\"LOCKED\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":117,"id":"[\"PRIMITIVE\",\"UNLOCKED\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":118,"id":"[\"PRIMITIVE\",\"SHELL\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":119,"id":"[\"PRIMITIVE\",\"BOSS\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":120,"id":"[\"PRIMITIVE\",\"CREASE\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":121,"id":"[\"PRIMITIVE\",\"TOPSHELLCUT\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":122,"id":"[\"PRIMITIVE\",\"SIDESHELLCUT\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":123,"id":"[\"PRIMITIVE\",\"TOPBOTTOMENTITY\"]"}||{"display":true,"pick":true}|
+{"type":"PRIMITIVE","ticket":124,"id":"[\"PRIMITIVE\",\"SIDEENTITY\"]"}||{"display":true,"pick":true}|
+{"type":"SILK_OPTS","ticket":125,"id":"[\"SILK_OPTS\",3]"}||{"defaultColor":"#000000","baseColor":"#FFFFFF"}|
+{"type":"SILK_OPTS","ticket":126,"id":"[\"SILK_OPTS\",4]"}||{"defaultColor":"#000000","baseColor":"#FFFFFF"}|
+{"type":"PREFERENCE","ticket":127,"id":"PREFERENCE"}||{"startTrackWidthFollowLast":false,"lastTrackWidth":10,"startViaSizeFollowLast":false,"lastViaInnerDiameter":12.0078,"lastViaDiameter":24.0158,"snap":true,"routingMode":"OBSTRUCT","routingCorner":"L45","removeLoop":true,"rotatingObject":false,"trackFollow":false,"stretchTrackMinCorner":1,"realTimeUpdateUnusedLayers":false,"unusedPadRange":"VIA","pathOptimization4BePushed":"SINGLE"}|
+{"type":"RULE","ticket":128,"id":"[\"RULE\",\"SAFE\",\"safeClearance\"]"}||{"ruleState":"DEFAULT","ruleContext":{"unit":"mil","isForAll":"ALL","safeSpacing":[{"layerId":1,"isOpen":true,"content":[[6],[6,6],[6,6,6],[6,6,6,6],[6,6,6,6,6],[6,6,6,6,6,6],[6,6,6,6,6,6,6],[10,10,10,10,10,10,10,10],[6,6,6,6,6,6,6,10,6],[6,6,6,6,6,6,6,10,6,6],[6,6,6,6,6,6,6,10,6,6,6],[11.8,11.8,11.8,11.8,11.8,11.8,11.8,10,11.8,11.8,11.8],[6,6,6,6,6,6,6,10,6,6,6,11.8]]}]}}|
+{"type":"RULE","ticket":129,"id":"[\"RULE\",\"OTHER\",\"otherClearance\"]"}||{"ruleState":"DEFAULT","ruleContext":{"unit":"mm","deviceClearance":0,"thru2SmdClearance":0,"holeClearance":11.8}}|
+{"type":"RULE","ticket":130,"id":"[\"RULE\",\"TRACK\",\"trackWidth\"]"}||{"ruleState":"DEFAULT","ruleContext":{"unit":"mil","track":{"isOpen":true,"content":[{"layerId":1,"stroMin":5,"stroDef":10,"stroMax":100}]}}}|
+{"type":"RULE","ticket":131,"id":"[\"RULE\",\"NET_LENGTH\",\"netLength\"]"}||{"ruleState":"DEFAULT","ruleContext":{"unit":"mm","netLenMin":0,"netLenMax":0}}|
+{"type":"RULE","ticket":132,"id":"[\"RULE\",\"DIFFER_ENTAIL\",\"differentialPair\"]"}||{"ruleState":"DEFAULT","ruleContext":{"unit":"mil","stroWidth":{"isOpen":true,"content":[{"layerId":1,"stroMin":5,"stroDef":10,"stroMax":100}]},"spacing":{"isOpen":true,"content":[{"layerId":1,"spacMin":6,"spacDef":6}]},"differPairLenTolerMax":10}}|
+{"type":"RULE","ticket":133,"id":"[\"RULE\",\"BLIND\",\"blindVia\"]"}||{"ruleState":"DEFAULT","ruleContext":{"blinds":{"content":[]}}}|
+{"type":"RULE","ticket":134,"id":"[\"RULE\",\"RADIUS\",\"viaSize\"]"}||{"ruleState":"DEFAULT","ruleContext":{"unit":"mm","minRadius":9.8425,"defRadius":12.0079,"maxRadius":196.8504,"minInner":5.9055,"defInner":6.0039,"maxInner":118.1102}}|
+{"type":"RULE","ticket":135,"id":"[\"RULE\",\"PLANE\",\"innerPlane\"]"}||{"ruleState":"DEFAULT","ruleContext":{"unit":"mil","mulPad":{"isOpen":true,"content":[{"layerId":1,"connType":"DIVERGENCE","spoWidth":10,"spoSpac":10,"spoAng":90}]}}}|
+{"type":"RULE","ticket":136,"id":"[\"RULE\",\"COPPER\",\"copperRegion\"]"}||{"ruleState":"DEFAULT","ruleContext":{"unit":"mil","sglPad":{"isOpen":true,"content":[{"layerId":1,"connType":"DIVERGENCE","spoWidth":10,"spoSpac":10,"spoAng":90}]},"mulPad":{"isOpen":true,"content":[{"layerId":1,"connType":"DIVERGENCE","spoWidth":10,"spoSpac":10,"spoAng":90}]},"track":{"isOpen":true,"content":[{"layerId":1,"connType":"DIRECT"}]}}}|
+{"type":"RULE","ticket":137,"id":"[\"RULE\",\"PASTE\",\"pasteMaskExpansion\"]"}||{"ruleState":"DEFAULT","ruleContext":{"unit":"mil","padTopExpan":0,"padBotExpan":0,"testPointTopExpan":-1000,"testPointBotExpan":-1000}}|
+{"type":"RULE","ticket":138,"id":"[\"RULE\",\"SOLDER\",\"solderMaskExpansion\"]"}||{"ruleState":"DEFAULT","ruleContext":{"unit":"mil","padTopExpan":2,"padBotExpan":2,"viaTopExpan":-1000,"viaBotExpan":-1000,"testPointTopExpan":2,"testPointBotExpan":2}}|
+{"type":"RULE","ticket":139,"id":"[\"RULE\",\"AUTO_ROUTER\",\"Common\"]"}||{"ruleState":"DEFAULT","ruleContext":{"routingCorner":"L45","isKeep":true,"viaQuantity":"LESS","routingEffectPriority":"SPEED_FIRST","layers":[1,2,12],"ignoreNets":[]}}|
+{"type":"RULE","ticket":140,"id":"[\"RULE\",\"SAFE\",\"Plane_innerPlane\"]"}||{"ruleState":0,"ruleContext":{"unit":"mil","isForAll":"ALL","safeSpacing":[{"layerId":1,"isOpen":true,"content":[[6],[6,6],[6,6,6],[6,6,6,6],[6,6,6,6,6],[6,6,6,6,6,6],[6,6,6,6,6,6,6],[10,10,10,10,10,10,10,10],[6,6,6,6,6,6,6,10,6],[6,6,6,6,6,6,6,10,6,6],[6,6,6,6,6,6,6,10,6,6,6],[11.8,11.8,11.8,11.8,11.8,11.8,11.8,10,11.8,11.8,11.8],[6,6,6,6,6,6,6,10,6,6,6,11.8]]}]}}|
+{"type":"RULE","ticket":141,"id":"[\"RULE\",\"SAFE\",\"Copper_copperRegion\"]"}||{"ruleState":0,"ruleContext":{"unit":"mil","isForAll":"ALL","safeSpacing":[{"layerId":1,"isOpen":true,"content":[[6],[6,6],[6,6,6],[6,6,6,6],[6,6,6,6,6],[6,6,6,6,6,6],[6,6,6,6,6,6,6],[10,10,10,10,10,10,10,10],[6,6,6,6,6,6,6,10,6],[6,6,6,6,6,6,6,10,6,6],[6,6,6,6,6,6,6,10,6,6,6],[11.8,11.8,11.8,11.8,11.8,11.8,11.8,10,11.8,11.8,11.8],[6,6,6,6,6,6,6,10,6,6,6,11.8]]}]}}|
+{"type":"RULE_SELECTOR","ticket":142,"id":"[\"RULE_SELECTOR\",[\"NET\",\"\"]]"}||{"ruleOrder":4,"ruleKeyValue":{},"copperValue":{"COPPER":"default"},"innerPlaneValue":{"PLANE":"default"}}|
+{"type":"PANELIZE","ticket":143,"id":"PANELIZE"}||{"on":false,"row":1,"column":1,"rowSpacing":0,"columnSpacing":0,"onlyOutline":true,"horizontalStamp":{"on":false,"stampHoleGroupQuantity":1,"stampHoleDiameter":21.6535,"stampHoleQuantityPerGroup":8,"stampHoleSpacing":33.4646},"verticalStamp":{"on":false,"stampHoleGroupQuantity":1,"stampHoleDiameter":21.6535,"stampHoleQuantityPerGroup":8,"stampHoleSpacing":33.4646},"horizontalSize":{"on":false,"sideHeight":236.2205,"positionHoleDiameter":78.7402,"markDiameter":39.3701,"markExpansion":19.685},"verticalSize":{"on":true,"sideHeight":236.2205,"positionHoleDiameter":78.7402,"markDiameter":39.3701,"markExpansion":19.685}}|
+{"type":"ELE_PLACEHOLDER","ticket":144,"id":"placeholder1"}||{"dataType":"PAD","max":1}|
+{"type":"PAD","ticket":145,"id":"e1"}||{"groupId":0,"netName":"","layerId":1,"num":"1","centerX":-33.5,"centerY":-0.4,"padAngle":90,"hole":null,"defaultPad":{"padType":"RECT","width":31.5,"height":31.5,"radius":0},"specialPad":[],"padOffsetX":0,"padOffsetY":0,"relativeAngle":0,"plated":true,"padType":"NORMAL","topSolderExpansion":2,"bottomSolderExpansion":2,"topPasteExpansion":0,"bottomPasteExpansion":0,"locked":false,"zIndex":1,"connectMode":null,"spokeSpace":null,"spokeWidth":null,"spokeAngle":null,"padLen":0}|
+{"type":"PAD","ticket":146,"id":"e2"}||{"groupId":0,"netName":"","layerId":1,"num":"2","centerX":29.5,"centerY":-0.2,"padAngle":90,"hole":null,"defaultPad":{"padType":"RECT","width":31.5,"height":31.5,"radius":0},"specialPad":[],"padOffsetX":0,"padOffsetY":0,"relativeAngle":0,"plated":true,"padType":"NORMAL","topSolderExpansion":2,"bottomSolderExpansion":2,"topPasteExpansion":0,"bottomPasteExpansion":0,"locked":false,"zIndex":2,"connectMode":null,"spokeSpace":null,"spokeWidth":null,"spokeAngle":null,"padLen":0}|
+{"type":"ELE_PLACEHOLDER","ticket":147,"id":"placeholder2"}||{"dataType":"FILL","max":20}|
+{"type":"FILL","ticket":148,"id":"e20"}||{"groupId":0,"netName":"","layerId":49,"width":0.2,"fillStyle":"SOLID","path":[["CIRCLE",-33.5,-16.2,2.4]],"locked":false,"zIndex":20,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"FILL","ticket":149,"id":"e21"}||{"groupId":0,"netName":"","layerId":13,"width":1,"fillStyle":"SOLID","path":[[18.8,2.4,"L",40.1,2.4,40.1,-2.7,18.8,-2.7,18.8,2.4]],"locked":false,"zIndex":21,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"FILL","ticket":150,"id":"e22"}||{"groupId":0,"netName":"","layerId":13,"width":1,"fillStyle":"SOLID","path":[[26.9,-10.8,"L",26.9,10.4,32,10.4,32,-10.8,26.9,-10.8]],"locked":false,"zIndex":22,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"FILL","ticket":151,"id":"e23"}||{"groupId":0,"netName":"","layerId":13,"width":1,"fillStyle":"SOLID","path":[[-44.1,2.1,"L",-22.9,2.1,-22.9,-3,-44.1,-3,-44.1,2.1]],"locked":false,"zIndex":23,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"FILL","ticket":152,"id":"e24"}||{"groupId":0,"netName":"","layerId":50,"width":1,"fillStyle":"SOLID","path":[[17.7,-15.9,"L",17.7,15.6,29.5,15.6,29.5,-15.9,17.7,-15.9]],"locked":false,"zIndex":24,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"FILL","ticket":153,"id":"e25"}||{"groupId":0,"netName":"","layerId":50,"width":1,"fillStyle":"SOLID","path":[[-33.5,-16.2,"L",-33.5,15.3,-21.7,15.3,-21.7,-16.2,-33.5,-16.2]],"locked":false,"zIndex":25,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"ELE_PLACEHOLDER","ticket":154,"id":"placeholder3"}||{"dataType":"POLY","max":3}|
+{"type":"POLY","ticket":155,"id":"e3"}||{"groupId":0,"netName":"","layerId":3,"width":5.9,"path":[6.7,-13,"L",6.3,-13],"locked":false,"zIndex":3,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":156,"id":"e4"}||{"groupId":0,"netName":"","layerId":3,"width":5.9,"path":[6.3,-13,"L",-6.7,0],"locked":false,"zIndex":4,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":157,"id":"e5"}||{"groupId":0,"netName":"","layerId":3,"width":5.9,"path":[6.7,13.7,"L",6.7,13.3],"locked":false,"zIndex":5,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":158,"id":"e6"}||{"groupId":0,"netName":"","layerId":3,"width":5.9,"path":[6.7,13.3,"L",-6.7,0],"locked":false,"zIndex":6,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":159,"id":"e7"}||{"groupId":0,"netName":"","layerId":3,"width":5.9,"path":[6.7,13.7,"L",6.7,-13],"locked":false,"zIndex":7,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":160,"id":"e8"}||{"groupId":0,"netName":"","layerId":3,"width":5.9,"path":[7.5,29.5,"L",52.7,29.5],"locked":false,"zIndex":8,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":161,"id":"e9"}||{"groupId":0,"netName":"","layerId":3,"width":5.9,"path":[7.5,-29.6,"L",52.7,-29.6],"locked":false,"zIndex":9,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":162,"id":"e10"}||{"groupId":0,"netName":"","layerId":3,"width":5.9,"path":[52.7,29.5,"L",52.7,-28.8],"locked":false,"zIndex":10,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":163,"id":"e11"}||{"groupId":0,"netName":"","layerId":3,"width":5.9,"path":[-7.5,-29.7,"L",-48.8,-29.7],"locked":false,"zIndex":11,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":164,"id":"e12"}||{"groupId":0,"netName":"","layerId":3,"width":5.9,"path":[-60.6,-13.9,"L",-60.6,-17.9],"locked":false,"zIndex":12,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":165,"id":"e13"}||{"groupId":0,"netName":"","layerId":3,"width":5.9,"path":[-60.6,-17.9,"L",-48.8,-29.7],"locked":false,"zIndex":13,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":166,"id":"e14"}||{"groupId":0,"netName":"","layerId":3,"width":5.9,"path":[-60.6,13.6,"L",-60.6,-13.9],"locked":false,"zIndex":14,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":167,"id":"e15"}||{"groupId":0,"netName":"","layerId":3,"width":5.9,"path":[-60.6,13.6,"L",-60.6,17.6],"locked":false,"zIndex":15,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":168,"id":"e16"}||{"groupId":0,"netName":"","layerId":3,"width":5.9,"path":[-60.6,17.6,"L",-48.8,29.4],"locked":false,"zIndex":16,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":169,"id":"e17"}||{"groupId":0,"netName":"","layerId":3,"width":5.9,"path":[-7.5,29.4,"L",-48.8,29.4],"locked":false,"zIndex":17,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":170,"id":"e18"}||{"groupId":0,"netName":"","layerId":3,"width":5.9,"path":[6.7,0,"L",-6.7,0],"locked":false,"zIndex":18,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":171,"id":"e19"}||{"groupId":0,"netName":"","layerId":48,"width":2,"path":[-33.5,-16,"L",-33.5,15.4,29.5,15.4,29.5,-16,-33.5,-16],"locked":false,"zIndex":19,"polyType":"NORMAL"}|
+{"type":"ATTR","ticket":172,"id":"e0"}||{"groupId":0,"parentId":"","layerId":3,"x":null,"y":null,"key":"Footprint","value":"LED_0603","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":0,"specialColor":"#000000"}|
 {"type":"DOCHEAD","ticket":253}||{"docType":"DEVICE","client":"047df9b25e4c2ed7","uuid":"518ade2aba748241","updateTime":1796468639900,"version":"1781064004000","editVersion":"4.1.126","user":{}}|
 {"type":"META","ticket":253,"id":"META"}||{"title":"E103-W20(7628)","tags":["物联网/通信模块","WiFi模块"],"source":"1611e548289944e998cfbadb4ef010e5|0819f05c4eef4c71ace90d822a990e87","images":["https://alimg.szlcsc.com/upload/public/product/middle/20230206/08892C2E7E101A406A77A7000872B21E.jpg"],"attributes":{"LCSC Part Name":"亿佰特串口转WiFi贴片式低功耗无线路由模块E103-W20支持AP,STA","Supplier Part":"C5352943","Manufacturer":"EBYTE(亿佰特)","Manufacturer Part":"E103-W20(7628)","Supplier Footprint":"SMD,36.1x18.7mm","JLCPCB Part Class":"Extended Part","Datasheet":"https://item.szlcsc.com/datasheet/E103-W20(7628)/6142148.html","Supplier":"LCSC","Add into BOM":"yes","Convert to PCB":"yes","Symbol":"3e6afcddf4af71d0","Designator":"U?","Footprint":"d45537c870038d89","Utilized IC / Part":"MT7628AN","Wireless Standard":"IEEE802.11b/g/n","Interface Type":"I2C；GPIO；JTAG；UART；SPI；PWM；SDIO；I2S","Antenna Type":"IPX接口","Output Power":"24dBm","Voltage - Supply":"3.1V~3.5V","Sensitivity":"-89.5dBm","Operating Temperature":"-20℃~+55℃","Features":"支持以太网PHY；支持USB接口","Name":"={Manufacturer Part}","Description":"核心芯片:MT7628AN;天线形式:IPX接口;发射功率:24dBm;接收灵敏度:-89.5dBm;","SymbolName":"{\"name\":\"E103-W20(7628)\",\"uuid\":\"3e6afcddf4af71d0\",\"source\":\"\"}","FootprintName":"{\"name\":\"COMM-SMD_56P-L36.1-W18.7-P1.4-BR\",\"uuid\":\"d45537c870038d89\",\"source\":\"\"}"}}|
 {"type":"DOCHEAD","ticket":1420}||{"docType":"DEVICE","client":"047df9b25e4c2ed7","uuid":"174fc5f0c7a51375","updateTime":1796471086637,"version":"1658435056","editVersion":"4.1.126","user":{}}|
@@ -4181,7 +4391,9 @@
 {"type":"META","ticket":1073112,"id":"META"}||{"title":"SMBJ28A","tags":["三极管/MOS管/晶体管","静电和浪涌保护(TVS/ESD)"],"source":"15556046d1184c928fa69d9212cd96cc|0819f05c4eef4c71ace90d822a990e87","images":["https://alimg.szlcsc.com/upload/public/product/middle/20230110/90359C565C5DD26BCE180258CFB9EDC3.jpg"],"attributes":{"LCSC Part Name":"SMBJ28A","Supplier Part":"C356769","Manufacturer":"JJW(捷捷微)","Manufacturer Part":"SMBJ28A","Supplier Footprint":"SMB(DO-214AA)","JLCPCB Part Class":"Extended Part","Datasheet":"https://atta.szlcsc.com/upload/public/pdf/source/20190118/C364661_581AFCFF6ECC065E7F89B606E0837F4E.pdf","Supplier":"LCSC","Add into BOM":"yes","Convert to PCB":"yes","Symbol":"4edb986a74c3da66","Designator":"D?","Footprint":"5b28f2261d559f0c","3D Model":"cc3d8e58ee484da79e0e111f2f6576d4|0819f05c4eef4c71ace90d822a990e87","3D Model Title":"SMB_L4.6-W3.6-LS5.3-L-FD","3D Model Transform":"212.598,141.732,0,180,0,0,0,0.591,0","Reverse Stand-Off Voltage (Vrwm)":"28V","Maximum Clamping Voltage":"45.4V","Peak Pulse Current (Ipp)":"13.2A","Breakdown Voltage":"31.1V","Type":"TVS","Name":"={Manufacturer Part}","Description":"反向截止电压(Vrwm):28V;最大钳位电压:45.4V;峰值脉冲电流(Ipp):13.2A;击穿电压:31.1V;","SymbolName":"{\"name\":\"SMBJ28A_C356769\",\"uuid\":\"4edb986a74c3da66\",\"source\":\"\"}","FootprintName":"{\"name\":\"SMB_L4.6-W3.6-LS5.3-L-FD\",\"uuid\":\"5b28f2261d559f0c\",\"source\":\"\"}"}}|
 {"type":"DOCHEAD","ticket":1073205}||{"docType":"DEVICE","client":"dee377284d748b4a","uuid":"759d6c00372239c6","updateTime":1796561197570,"version":"1657916706000","editVersion":"4.1.126","user":{}}|
 {"type":"META","ticket":1073205,"id":"META"}||{"title":"SS34","tags":[],"source":"8f5432cbd8844407abbc4f3dfc4821ff|0819f05c4eef4c71ace90d822a990e87","images":[],"attributes":{"LCSC Part Name":"SS34","Supplier Part":"C9900023345","Manufacturer":"","Manufacturer Part":"SS34","Supplier Footprint":"SMA,DO-214AC","JLCPCB Part Class":"Extended Part","Datasheet":"","Supplier":"LCSC","Add into BOM":"yes","Convert to PCB":"yes","Symbol":"3873d922f86b64db","Designator":"D?","Footprint":"555f2f59a0d1cf95","3D Model":"8d2dd2e50a3a4b27821fa63d469a8f11|0819f05c4eef4c71ace90d822a990e87","3D Model Title":"SMA_L4.3-W2.6-LS5.0-RD","3D Model Transform":"196.85,102.362,0,0,0,0,0,0,0","Name":"={Manufacturer Part}","Description":"","SymbolName":"{\"name\":\"SS34_C9900023345\",\"uuid\":\"3873d922f86b64db\",\"source\":\"\"}","FootprintName":"{\"name\":\"SMA_L4.3-W2.6-LS5.0-RD\",\"uuid\":\"555f2f59a0d1cf95\",\"source\":\"\"}"}}|
-{"type":"DOCHEAD","ticket":4}||{"docType":"PCB","client":"dee377284d748b4a","uuid":"8ff258f7245eb681","updateTime":1796564279239,"version":"1796564279239","editVersion":"4.1.126","user":{}}|
+{"type":"DOCHEAD","ticket":1095873}||{"docType":"DEVICE","client":"dee377284d748b4a","uuid":"5a5ee99ba4819427","updateTime":1796568668995,"version":"1701866084000","editVersion":"4.1.126","user":{}}|
+{"type":"META","ticket":1095873,"id":"META"}||{"title":"LED_0603-R","tags":[],"source":"2d606df000804394b878b41181f318c1|0819f05c4eef4c71ace90d822a990e87","images":[""],"attributes":{"Convert to PCB":"yes","Add into BOM":"yes","Designator":"LED?","Supplier Footprint":"0603","Symbol":"9c369f0516e031d9","Footprint":"1eeacfb60d56e509","3D Model":"dd8257b0d61a4cd7b68939a056e08095|0819f05c4eef4c71ace90d822a990e87","3D Model Title":"LED-0603_R","3D Model Transform":"58.72,29.4,22.03,0,0,0,0,0,0","Name":"","Description":"","SymbolName":"{\"name\":\"LED_R\",\"uuid\":\"9c369f0516e031d9\",\"source\":\"\"}","FootprintName":"{\"name\":\"LED_0603\",\"uuid\":\"1eeacfb60d56e509\",\"source\":\"\"}"}}|
+{"type":"DOCHEAD","ticket":4}||{"docType":"PCB","client":"dee377284d748b4a","uuid":"8ff258f7245eb681","updateTime":1796568800776,"version":"1796568800776","editVersion":"4.1.126","user":{}}|
 {"type":"META","ticket":4,"id":"META"}||{"title":"PCB1","parent":"","source":"","board":"726296a3fc857a43","zIndex":null}|
 {"type":"PRIMITIVE","ticket":541,"id":"[\"PRIMITIVE\",\"ALL\"]"}||{"display":true,"pick":false,"transparency":null,"viewMode":null}|
 {"type":"PRIMITIVE","ticket":542,"id":"[\"PRIMITIVE\",\"COMPONENT\"]"}||{"display":true,"pick":true,"transparency":null,"viewMode":null}|
@@ -4349,7 +4561,7 @@
 {"type":"PAD_NET","ticket":794,"id":"[\"PAD_NET\",\"a6c4c26e8fb2e8b5\",\"11\",\"e26\"]"}||{"partitionId":"","padNet":"LED2","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":795,"id":"[\"PAD_NET\",\"a6c4c26e8fb2e8b5\",\"12\",\"e27\"]"}||{"partitionId":"","padNet":"LED1","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":796,"id":"[\"PAD_NET\",\"a6c4c26e8fb2e8b5\",\"13\",\"e28\"]"}||{"partitionId":"","padNet":"LED0","padLen":null,"propagationDelay":null,"attrsMap":{}}|
-{"type":"PAD_NET","ticket":797,"id":"[\"PAD_NET\",\"a6c4c26e8fb2e8b5\",\"14\",\"e29\"]"}||{"partitionId":"","padNet":"SW_RST","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":797,"id":"[\"PAD_NET\",\"a6c4c26e8fb2e8b5\",\"14\",\"e29\"]"}||{"partitionId":"","padNet":"","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":798,"id":"[\"PAD_NET\",\"a6c4c26e8fb2e8b5\",\"15\",\"e30\"]"}||{"partitionId":"","padNet":"ESP_RX","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":799,"id":"[\"PAD_NET\",\"a6c4c26e8fb2e8b5\",\"16\",\"e31\"]"}||{"partitionId":"","padNet":"ESP_TX","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":800,"id":"[\"PAD_NET\",\"a6c4c26e8fb2e8b5\",\"17\",\"e32\"]"}||{"partitionId":"","padNet":"","padLen":null,"propagationDelay":null,"attrsMap":{}}|
@@ -4382,7 +4594,7 @@
 {"type":"PAD_NET","ticket":827,"id":"[\"PAD_NET\",\"a6c4c26e8fb2e8b5\",\"49\",\"e59\"]"}||{"partitionId":"","padNet":"RX3_N","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":828,"id":"[\"PAD_NET\",\"a6c4c26e8fb2e8b5\",\"48\",\"e60\"]"}||{"partitionId":"","padNet":"RX3_P","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":829,"id":"[\"PAD_NET\",\"a6c4c26e8fb2e8b5\",\"47\",\"e61\"]"}||{"partitionId":"","padNet":"TX3_N","padLen":null,"propagationDelay":null,"attrsMap":{}}|
-{"type":"PAD_NET","ticket":830,"id":"[\"PAD_NET\",\"a6c4c26e8fb2e8b5\",\"33\",\"e62\"]"}||{"partitionId":"","padNet":"LED_WIFI","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":830,"id":"[\"PAD_NET\",\"a6c4c26e8fb2e8b5\",\"33\",\"e62\"]"}||{"partitionId":"","padNet":"$1N33","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":831,"id":"[\"PAD_NET\",\"a6c4c26e8fb2e8b5\",\"32\",\"e63\"]"}||{"partitionId":"","padNet":"CONSOLE_RX","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":832,"id":"[\"PAD_NET\",\"a6c4c26e8fb2e8b5\",\"31\",\"e64\"]"}||{"partitionId":"","padNet":"CONSOLE_TX","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":833,"id":"[\"PAD_NET\",\"a6c4c26e8fb2e8b5\",\"30\",\"e65\"]"}||{"partitionId":"","padNet":"","padLen":null,"propagationDelay":null,"attrsMap":{}}|
@@ -4431,7 +4643,7 @@
 {"type":"ATTR","ticket":1242,"id":"1f88a857a7f4e208e0"}|||
 {"type":"NET","ticket":1027964,"id":"[\"NET\",\"ESP_RX\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
 {"type":"NET","ticket":1027965,"id":"[\"NET\",\"ESP_TX\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
-{"type":"NET","ticket":1027966,"id":"[\"NET\",\"LED_WIFI\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
+{"type":"NET","ticket":1027966,"id":"[\"NET\",\"LED_WIFI\"]"}|||
 {"type":"NET","ticket":1027967,"id":"[\"NET\",\"CONSOLE_RX\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
 {"type":"NET","ticket":1027968,"id":"[\"NET\",\"CONSOLE_TX\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
 {"type":"NET","ticket":1027969,"id":"[\"NET\",\"$12N55\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
@@ -4503,10 +4715,10 @@
 {"type":"PAD_NET","ticket":1028058,"id":"[\"PAD_NET\",\"cfbb928b117845f4\",\"3\",\"e8\"]"}||{"partitionId":"","padNet":"ESP_LED","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1028059,"id":"[\"PAD_NET\",\"cfbb928b117845f4\",\"4\",\"e9\"]"}||{"partitionId":"","padNet":"ESP_3V3","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1028060,"id":"[\"PAD_NET\",\"cfbb928b117845f4\",\"1\",\"e10\"]"}||{"partitionId":"","padNet":"","padLen":null,"propagationDelay":null,"attrsMap":{}}|
-{"type":"COMPONENT","ticket":1028061,"id":"cfbb928b117845f4"}||{"partitionId":"","groupId":0,"layerId":1,"x":760,"y":-1500.633,"angle":180,"attrs":{"Unique ID":"gge287","Reuse Block":"","Group ID":"","Channel ID":"$12I38","DeviceName":"{\"name\":\"WS2812B-2020-V6\",\"source\":\"\",\"uuid\":\"1d2568c7e3cf62ab\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"cfbb928b117845f4e7":{"pinClass":"","differentialPairClass":""},"cfbb928b117845f4e8":{"pinClass":"","differentialPairClass":""},"cfbb928b117845f4e9":{"pinClass":"","differentialPairClass":""},"cfbb928b117845f4e10":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
-{"type":"ATTR","ticket":1028066,"id":"cfbb928b117845f4e28"}||{"partitionId":"","groupID":0,"parentId":"cfbb928b117845f4","layerId":3,"x":null,"y":null,"key":"Footprint","value":"3a150f9286823a2c","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":180,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
-{"type":"ATTR","ticket":1028067,"id":"cfbb928b117845f4e29"}||{"partitionId":"","groupID":0,"parentId":"cfbb928b117845f4","layerId":3,"x":710,"y":-1595.633,"key":"Designator","value":"LED3","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":360,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
-{"type":"ATTR","ticket":1028068,"id":"cfbb928b117845f4e0"}||{"partitionId":"","groupID":0,"parentId":"cfbb928b117845f4","layerId":3,"x":null,"y":null,"key":"Device","value":"1d2568c7e3cf62ab","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":180,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"COMPONENT","ticket":1028061,"id":"cfbb928b117845f4"}||{"partitionId":"","groupId":0,"layerId":1,"x":625,"y":-955,"angle":0,"attrs":{"Unique ID":"gge287","Reuse Block":"","Group ID":"","Channel ID":"$12I38","DeviceName":"{\"name\":\"WS2812B-2020-V6\",\"source\":\"\",\"uuid\":\"1d2568c7e3cf62ab\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"cfbb928b117845f4e7":{"pinClass":"","differentialPairClass":""},"cfbb928b117845f4e8":{"pinClass":"","differentialPairClass":""},"cfbb928b117845f4e9":{"pinClass":"","differentialPairClass":""},"cfbb928b117845f4e10":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
+{"type":"ATTR","ticket":1028066,"id":"cfbb928b117845f4e28"}||{"partitionId":"","groupID":0,"parentId":"cfbb928b117845f4","layerId":3,"x":null,"y":null,"key":"Footprint","value":"3a150f9286823a2c","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":360,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"ATTR","ticket":1028067,"id":"cfbb928b117845f4e29"}||{"partitionId":"","groupID":0,"parentId":"cfbb928b117845f4","layerId":3,"x":568.9,"y":-905,"key":"Designator","value":"LED3","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":720,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"ATTR","ticket":1028068,"id":"cfbb928b117845f4e0"}||{"partitionId":"","groupID":0,"parentId":"cfbb928b117845f4","layerId":3,"x":null,"y":null,"key":"Device","value":"1d2568c7e3cf62ab","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":360,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
 {"type":"PAD_NET","ticket":1028069,"id":"[\"PAD_NET\",\"055600a1b71199e4\",\"2\",\"e7\"]"}|||
 {"type":"PAD_NET","ticket":1028070,"id":"[\"PAD_NET\",\"055600a1b71199e4\",\"1\",\"e8\"]"}|||
 {"type":"COMPONENT","ticket":1028071,"id":"055600a1b71199e4"}|||
@@ -4521,9 +4733,9 @@
 {"type":"ATTR","ticket":1028084,"id":"1559328e7efe9b5ee0"}||{"partitionId":"","groupID":0,"parentId":"1559328e7efe9b5e","layerId":3,"x":null,"y":null,"key":"Device","value":"174fc5f0c7a51375","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":270,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
 {"type":"PAD_NET","ticket":1028085,"id":"[\"PAD_NET\",\"738e493ddc51d5a1\",\"2\",\"e7\"]"}||{"partitionId":"","padNet":"ESP_3V3","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1028086,"id":"[\"PAD_NET\",\"738e493ddc51d5a1\",\"1\",\"e8\"]"}||{"partitionId":"","padNet":"ESP_MISO","padLen":null,"propagationDelay":null,"attrsMap":{}}|
-{"type":"COMPONENT","ticket":1028087,"id":"738e493ddc51d5a1"}||{"partitionId":"","groupId":0,"layerId":1,"x":685,"y":-1675,"angle":270,"attrs":{"Unique ID":"gge279_2","Reuse Block":"","Group ID":"","Channel ID":"$12I46","DeviceName":"{\"name\":\"0603WAF1002T5E\",\"source\":\"\",\"uuid\":\"174fc5f0c7a51375\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"738e493ddc51d5a1e7":{"pinClass":"","differentialPairClass":""},"738e493ddc51d5a1e8":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
+{"type":"COMPONENT","ticket":1028087,"id":"738e493ddc51d5a1"}||{"partitionId":"","groupId":0,"layerId":1,"x":710,"y":-1475,"angle":270,"attrs":{"Unique ID":"gge279_2","Reuse Block":"","Group ID":"","Channel ID":"$12I46","DeviceName":"{\"name\":\"0603WAF1002T5E\",\"source\":\"\",\"uuid\":\"174fc5f0c7a51375\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"738e493ddc51d5a1e7":{"pinClass":"","differentialPairClass":""},"738e493ddc51d5a1e8":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
 {"type":"ATTR","ticket":1028090,"id":"738e493ddc51d5a1e15"}||{"partitionId":"","groupID":0,"parentId":"738e493ddc51d5a1","layerId":3,"x":null,"y":null,"key":"Footprint","value":"13ec8f0cf9fec74e","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":270,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
-{"type":"ATTR","ticket":1028091,"id":"738e493ddc51d5a1e16"}||{"partitionId":"","groupID":0,"parentId":"738e493ddc51d5a1","layerId":3,"x":760,"y":-1730,"key":"Designator","value":"R84","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":450,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"ATTR","ticket":1028091,"id":"738e493ddc51d5a1e16"}||{"partitionId":"","groupID":0,"parentId":"738e493ddc51d5a1","layerId":3,"x":785,"y":-1530,"key":"Designator","value":"R84","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":450,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
 {"type":"ATTR","ticket":1028092,"id":"738e493ddc51d5a1e0"}||{"partitionId":"","groupID":0,"parentId":"738e493ddc51d5a1","layerId":3,"x":null,"y":null,"key":"Device","value":"174fc5f0c7a51375","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":270,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
 {"type":"PAD_NET","ticket":1028093,"id":"[\"PAD_NET\",\"b2c6b2b87213916d\",\"2\",\"e7\"]"}||{"partitionId":"","padNet":"LR_NRST","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1028094,"id":"[\"PAD_NET\",\"b2c6b2b87213916d\",\"1\",\"e8\"]"}||{"partitionId":"","padNet":"$12N55","padLen":null,"propagationDelay":null,"attrsMap":{}}|
@@ -4559,9 +4771,9 @@
 {"type":"PAD_NET","ticket":1028128,"id":"[\"PAD_NET\",\"e34ab150ebaa27a7\",\"6\",\"e57\"]"}||{"partitionId":"","padNet":"ESP_CS","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1028129,"id":"[\"PAD_NET\",\"e34ab150ebaa27a7\",\"5\",\"e58\"]"}||{"partitionId":"","padNet":"ESP_CLK","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1028130,"id":"[\"PAD_NET\",\"e34ab150ebaa27a7\",\"4\",\"e59\"]"}||{"partitionId":"","padNet":"ESP_MOSI","padLen":null,"propagationDelay":null,"attrsMap":{}}|
-{"type":"COMPONENT","ticket":1028131,"id":"e34ab150ebaa27a7"}||{"partitionId":"","groupId":0,"layerId":2,"x":1065,"y":-1055,"angle":0,"attrs":{"Unique ID":"gge216","Reuse Block":"","Group ID":"","Channel ID":"$12I2","DeviceName":"{\"name\":\"E80-900M2213S\",\"source\":\"\",\"uuid\":\"90e84bb347fe30bc\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"e34ab150ebaa27a7e38":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e39":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e40":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e41":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e42":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e43":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e44":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e45":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e46":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e47":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e48":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e49":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e50":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e51":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e52":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e53":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e54":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e55":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e56":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e57":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e58":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e59":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
+{"type":"COMPONENT","ticket":1028131,"id":"e34ab150ebaa27a7"}||{"partitionId":"","groupId":0,"layerId":2,"x":1075,"y":-1050,"angle":0,"attrs":{"Unique ID":"gge216","Reuse Block":"","Group ID":"","Channel ID":"$12I2","DeviceName":"{\"name\":\"E80-900M2213S\",\"source\":\"\",\"uuid\":\"90e84bb347fe30bc\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"e34ab150ebaa27a7e38":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e39":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e40":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e41":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e42":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e43":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e44":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e45":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e46":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e47":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e48":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e49":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e50":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e51":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e52":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e53":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e54":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e55":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e56":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e57":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e58":{"pinClass":"","differentialPairClass":""},"e34ab150ebaa27a7e59":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
 {"type":"ATTR","ticket":1028154,"id":"e34ab150ebaa27a7e1"}||{"partitionId":"","groupID":0,"parentId":"e34ab150ebaa27a7","layerId":4,"x":null,"y":null,"key":"Name","value":"={Manufacturer Part}","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":67.5,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":-1620,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
-{"type":"ATTR","ticket":1028155,"id":"e34ab150ebaa27a7e2"}||{"partitionId":"","groupID":0,"parentId":"e34ab150ebaa27a7","layerId":4,"x":687.4355,"y":-1588.62,"key":"Designator","value":"U24","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":-1620,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"ATTR","ticket":1028155,"id":"e34ab150ebaa27a7e2"}||{"partitionId":"","groupID":0,"parentId":"e34ab150ebaa27a7","layerId":4,"x":840,"y":-1625,"key":"Designator","value":"U24","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":-1800,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
 {"type":"ATTR","ticket":1028156,"id":"e34ab150ebaa27a7ee0"}||{"partitionId":"","groupID":0,"parentId":"e34ab150ebaa27a7","layerId":4,"x":null,"y":null,"key":"Footprint","value":"a2e3a9798d5d9671","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":-1620,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
 {"type":"ATTR","ticket":1028157,"id":"e34ab150ebaa27a7e0"}||{"partitionId":"","groupID":0,"parentId":"e34ab150ebaa27a7","layerId":4,"x":null,"y":null,"key":"Device","value":"90e84bb347fe30bc","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":-1620,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
 {"type":"PAD_NET","ticket":1028158,"id":"[\"PAD_NET\",\"8b50db9ce99a0524\",\"1\",\"e13\"]"}||{"partitionId":"","padNet":"GND","padLen":null,"propagationDelay":null,"attrsMap":{}}|
@@ -4575,7 +4787,7 @@
 {"type":"PAD_NET","ticket":1028166,"id":"[\"PAD_NET\",\"8b50db9ce99a0524\",\"9\",\"e21\"]"}||{"partitionId":"","padNet":"","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1028167,"id":"[\"PAD_NET\",\"8b50db9ce99a0524\",\"10\",\"e22\"]"}||{"partitionId":"","padNet":"","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1028168,"id":"[\"PAD_NET\",\"8b50db9ce99a0524\",\"11\",\"e23\"]"}||{"partitionId":"","padNet":"GND","padLen":null,"propagationDelay":null,"attrsMap":{}}|
-{"type":"PAD_NET","ticket":1028169,"id":"[\"PAD_NET\",\"8b50db9ce99a0524\",\"12\",\"e24\"]"}||{"partitionId":"","padNet":"ESP_LED","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":1028169,"id":"[\"PAD_NET\",\"8b50db9ce99a0524\",\"12\",\"e24\"]"}||{"partitionId":"","padNet":"LR_NRST","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1028170,"id":"[\"PAD_NET\",\"8b50db9ce99a0524\",\"13\",\"e25\"]"}||{"partitionId":"","padNet":"ESP_MISO","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1028171,"id":"[\"PAD_NET\",\"8b50db9ce99a0524\",\"14\",\"e26\"]"}||{"partitionId":"","padNet":"GND","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1028172,"id":"[\"PAD_NET\",\"8b50db9ce99a0524\",\"15\",\"e27\"]"}||{"partitionId":"","padNet":"","padLen":null,"propagationDelay":null,"attrsMap":{}}|
@@ -4585,7 +4797,7 @@
 {"type":"PAD_NET","ticket":1028176,"id":"[\"PAD_NET\",\"8b50db9ce99a0524\",\"19\",\"e31\"]"}||{"partitionId":"","padNet":"ESP_CS","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1028177,"id":"[\"PAD_NET\",\"8b50db9ce99a0524\",\"20\",\"e32\"]"}||{"partitionId":"","padNet":"LR_BUSY","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1028178,"id":"[\"PAD_NET\",\"8b50db9ce99a0524\",\"21\",\"e33\"]"}||{"partitionId":"","padNet":"LR_INT","padLen":null,"propagationDelay":null,"attrsMap":{}}|
-{"type":"PAD_NET","ticket":1028179,"id":"[\"PAD_NET\",\"8b50db9ce99a0524\",\"22\",\"e34\"]"}||{"partitionId":"","padNet":"LR_NRST","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":1028179,"id":"[\"PAD_NET\",\"8b50db9ce99a0524\",\"22\",\"e34\"]"}||{"partitionId":"","padNet":"ESP_LED","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1028180,"id":"[\"PAD_NET\",\"8b50db9ce99a0524\",\"23\",\"e35\"]"}||{"partitionId":"","padNet":"ESP_BOOT","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1028181,"id":"[\"PAD_NET\",\"8b50db9ce99a0524\",\"24\",\"e36\"]"}||{"partitionId":"","padNet":"","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1028182,"id":"[\"PAD_NET\",\"8b50db9ce99a0524\",\"25\",\"e37\"]"}||{"partitionId":"","padNet":"","padLen":null,"propagationDelay":null,"attrsMap":{}}|
@@ -4638,7 +4850,7 @@
 {"type":"ATTR","ticket":1028295,"id":"9493de3c89a047cae22"}|||
 {"type":"ATTR","ticket":1028296,"id":"9493de3c89a047cae23"}|||
 {"type":"ATTR","ticket":1028297,"id":"9493de3c89a047cae0"}|||
-{"type":"NET","ticket":1029052,"id":"[\"NET\",\"SW_RST\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
+{"type":"NET","ticket":1029052,"id":"[\"NET\",\"SW_RST\"]"}|||
 {"type":"PAD_NET","ticket":1029054,"id":"[\"PAD_NET\",\"708f32749a2f41c8\",\"2\",\"e7\"]"}|||
 {"type":"PAD_NET","ticket":1029055,"id":"[\"PAD_NET\",\"708f32749a2f41c8\",\"1\",\"e8\"]"}|||
 {"type":"COMPONENT","ticket":1029056,"id":"708f32749a2f41c8"}|||
@@ -4682,10 +4894,10 @@
 {"type":"ATTR","ticket":1029424,"id":"3d870cb2d402ad6ce1"}||{"partitionId":"","groupID":0,"parentId":"3d870cb2d402ad6c","layerId":3,"x":null,"y":null,"key":"Device","value":"75ea330e66acc482","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
 {"type":"PAD_NET","ticket":1029603,"id":"[\"PAD_NET\",\"7fb8b36fbb930545\",\"1\",\"e28\"]"}||{"partitionId":"","padNet":"TX4_P","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1029604,"id":"[\"PAD_NET\",\"7fb8b36fbb930545\",\"2\",\"e29\"]"}||{"partitionId":"","padNet":"TX4_N","padLen":null,"propagationDelay":null,"attrsMap":{}}|
-{"type":"PAD_NET","ticket":1029605,"id":"[\"PAD_NET\",\"7fb8b36fbb930545\",\"3\",\"e30\"]"}||{"partitionId":"","padNet":"RX4_P","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":1029605,"id":"[\"PAD_NET\",\"7fb8b36fbb930545\",\"3\",\"e30\"]"}||{"partitionId":"","padNet":"RX4_N","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1029606,"id":"[\"PAD_NET\",\"7fb8b36fbb930545\",\"4\",\"e31\"]"}||{"partitionId":"","padNet":"$1N123","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1029607,"id":"[\"PAD_NET\",\"7fb8b36fbb930545\",\"5\",\"e32\"]"}||{"partitionId":"","padNet":"$1N122","padLen":null,"propagationDelay":null,"attrsMap":{}}|
-{"type":"PAD_NET","ticket":1029608,"id":"[\"PAD_NET\",\"7fb8b36fbb930545\",\"6\",\"e33\"]"}||{"partitionId":"","padNet":"RX4_N","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":1029608,"id":"[\"PAD_NET\",\"7fb8b36fbb930545\",\"6\",\"e33\"]"}||{"partitionId":"","padNet":"RX4_P","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1029609,"id":"[\"PAD_NET\",\"7fb8b36fbb930545\",\"7\",\"e34\"]"}||{"partitionId":"","padNet":"","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1029610,"id":"[\"PAD_NET\",\"7fb8b36fbb930545\",\"8\",\"e35\"]"}||{"partitionId":"","padNet":"PGND","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1029611,"id":"[\"PAD_NET\",\"7fb8b36fbb930545\",\"9\",\"e36\"]"}||{"partitionId":"","padNet":"$1N72","padLen":null,"propagationDelay":null,"attrsMap":{}}|
@@ -4940,7 +5152,7 @@
 {"type":"PAD_NET","ticket":1052497,"id":"[\"PAD_NET\",\"e60fcaa29ef57d28\",\"2\",\"e7\"]"}||{"partitionId":"","padNet":"3V3_FB","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1052498,"id":"[\"PAD_NET\",\"e60fcaa29ef57d28\",\"1\",\"e8\"]"}||{"partitionId":"","padNet":"GND","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"ATTR","ticket":1052499,"id":"e60fcaa29ef57d28de19"}||{"partitionId":"","groupID":0,"parentId":"e60fcaa29ef57d28","layerId":3,"x":null,"y":null,"key":"Footprint","value":"9a65e735ecc20ab2","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":4365,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
-{"type":"ATTR","ticket":1052500,"id":"e60fcaa29ef57d28de20"}||{"partitionId":"","groupID":0,"parentId":"e60fcaa29ef57d28","layerId":3,"x":1104.2322,"y":-964.4615,"key":"Designator","value":"C131","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":5805,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"ATTR","ticket":1052500,"id":"e60fcaa29ef57d28de20"}||{"partitionId":"","groupID":0,"parentId":"e60fcaa29ef57d28","layerId":3,"x":1340,"y":-990,"key":"Designator","value":"C131","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":5805,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
 {"type":"ATTR","ticket":1052501,"id":"e60fcaa29ef57d28de0"}||{"partitionId":"","groupID":0,"parentId":"e60fcaa29ef57d28","layerId":3,"x":null,"y":null,"key":"Device","value":"bb1d962728ea747b","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":4365,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
 {"type":"COMPONENT","ticket":1052502,"id":"e0de1df8674b9144"}||{"partitionId":"","groupId":"2","layerId":1,"x":1306.8743,"y":-1112.2401,"angle":45,"attrs":{"Unique ID":"gge183_2","Reuse Block":"","Group ID":"","Channel ID":"$12I100","DeviceName":"{\"name\":\"HGC1206R5476M250NSPJ\",\"source\":\"\",\"uuid\":\"bb1d962728ea747b\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"e0de1df8674b9144e7":{"pinClass":"","differentialPairClass":""},"e0de1df8674b9144e8":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
 {"type":"PAD_NET","ticket":1052503,"id":"[\"PAD_NET\",\"e0de1df8674b9144\",\"2\",\"e7\"]"}||{"partitionId":"","padNet":"3V3_FB","padLen":null,"propagationDelay":null,"attrsMap":{}}|
@@ -5063,10 +5275,10 @@
 {"type":"ATTR","ticket":1057287,"id":"6dcbddbcbd56b151e0"}|||
 {"type":"PAD_NET","ticket":1057288,"id":"[\"PAD_NET\",\"64718972ccf2f1ba\",\"2\",\"e14\"]"}||{"partitionId":"","padNet":"GND","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1057289,"id":"[\"PAD_NET\",\"64718972ccf2f1ba\",\"1\",\"e15\"]"}||{"partitionId":"","padNet":"$1N104","padLen":null,"propagationDelay":null,"attrsMap":{}}|
-{"type":"COMPONENT","ticket":1057290,"id":"64718972ccf2f1ba"}||{"partitionId":"","groupId":0,"layerId":2,"x":2605,"y":-2190,"angle":0,"attrs":{"Reuse Block":"","Group ID":"","Channel ID":"$1I75","Unique ID":"gge327","DeviceName":"{\"name\":\"CAP_0603\",\"source\":\"\",\"uuid\":\"dae7b32ee56b1ea8\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"64718972ccf2f1bae14":{"pinClass":"","differentialPairClass":""},"64718972ccf2f1bae15":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
-{"type":"ATTR","ticket":1057293,"id":"64718972ccf2f1bae17"}||{"partitionId":"","groupID":0,"parentId":"64718972ccf2f1ba","layerId":4,"x":null,"y":null,"key":"Footprint","value":"688c670bd80d354f","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":180,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":17,"specialColor":null}|
-{"type":"ATTR","ticket":1057294,"id":"64718972ccf2f1bae18"}||{"partitionId":"","groupID":0,"parentId":"64718972ccf2f1ba","layerId":4,"x":2665,"y":-2270,"key":"Designator","value":"C5","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":360,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":18,"specialColor":null}|
-{"type":"ATTR","ticket":1057295,"id":"64718972ccf2f1bae0"}||{"partitionId":"","groupID":0,"parentId":"64718972ccf2f1ba","layerId":4,"x":null,"y":null,"key":"Device","value":"dae7b32ee56b1ea8","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":180,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"COMPONENT","ticket":1057290,"id":"64718972ccf2f1ba"}||{"partitionId":"","groupId":0,"layerId":1,"x":2605,"y":-2210,"angle":180,"attrs":{"Reuse Block":"","Group ID":"","Channel ID":"$1I75","Unique ID":"gge327","DeviceName":"{\"name\":\"CAP_0603\",\"source\":\"\",\"uuid\":\"dae7b32ee56b1ea8\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"64718972ccf2f1bae14":{"pinClass":"","differentialPairClass":""},"64718972ccf2f1bae15":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
+{"type":"ATTR","ticket":1057293,"id":"64718972ccf2f1bae17"}||{"partitionId":"","groupID":0,"parentId":"64718972ccf2f1ba","layerId":3,"x":null,"y":null,"key":"Footprint","value":"688c670bd80d354f","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":180,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":17,"specialColor":null}|
+{"type":"ATTR","ticket":1057294,"id":"64718972ccf2f1bae18"}||{"partitionId":"","groupID":0,"parentId":"64718972ccf2f1ba","layerId":3,"x":2545,"y":-2290,"key":"Designator","value":"C5","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":360,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":18,"specialColor":null}|
+{"type":"ATTR","ticket":1057295,"id":"64718972ccf2f1bae0"}||{"partitionId":"","groupID":0,"parentId":"64718972ccf2f1ba","layerId":3,"x":null,"y":null,"key":"Device","value":"dae7b32ee56b1ea8","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":180,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
 {"type":"PAD_NET","ticket":1057296,"id":"[\"PAD_NET\",\"b8ad5d14a5e57436\",\"2\",\"e14\"]"}|||
 {"type":"PAD_NET","ticket":1057297,"id":"[\"PAD_NET\",\"b8ad5d14a5e57436\",\"1\",\"e15\"]"}|||
 {"type":"COMPONENT","ticket":1057298,"id":"b8ad5d14a5e57436"}|||
@@ -5259,7 +5471,7 @@
 {"type":"PAD_NET","ticket":1063734,"id":"[\"PAD_NET\",\"050f7276458ab784\",\"2\",\"e8\"]"}||{"partitionId":"","padNet":"GND","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1063735,"id":"[\"PAD_NET\",\"050f7276458ab784\",\"1\",\"e9\"]"}||{"partitionId":"","padNet":"DP_M","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1063736,"id":"[\"PAD_NET\",\"050f7276458ab784\",\"6\",\"e10\"]"}||{"partitionId":"","padNet":"DM_M","padLen":null,"propagationDelay":null,"attrsMap":{}}|
-{"type":"PAD_NET","ticket":1063737,"id":"[\"PAD_NET\",\"050f7276458ab784\",\"5\",\"e11\"]"}||{"partitionId":"","padNet":"","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":1063737,"id":"[\"PAD_NET\",\"050f7276458ab784\",\"5\",\"e11\"]"}||{"partitionId":"","padNet":"VBUS","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1063738,"id":"[\"PAD_NET\",\"050f7276458ab784\",\"4\",\"e12\"]"}||{"partitionId":"","padNet":"","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"COMPONENT","ticket":1063739,"id":"050f7276458ab784"}||{"partitionId":"","groupId":0,"layerId":1,"x":1195,"y":-410,"angle":180,"attrs":{"Reuse Block":"","Group ID":"","Channel ID":"$12I134","Unique ID":"gge335","DeviceName":"{\"name\":\"SRV05-4\",\"source\":\"\",\"uuid\":\"22496d70069a425b\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"050f7276458ab784e7":{"pinClass":"","differentialPairClass":""},"050f7276458ab784e8":{"pinClass":"","differentialPairClass":""},"050f7276458ab784e9":{"pinClass":"","differentialPairClass":""},"050f7276458ab784e10":{"pinClass":"","differentialPairClass":""},"050f7276458ab784e11":{"pinClass":"","differentialPairClass":""},"050f7276458ab784e12":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
 {"type":"ATTR","ticket":1063746,"id":"050f7276458ab784e25"}||{"partitionId":"","groupID":0,"parentId":"050f7276458ab784","layerId":3,"x":null,"y":null,"key":"Footprint","value":"48af6c3efa46b10d","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":180,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
@@ -5502,31 +5714,31 @@
 {"type":"LINE","ticket":1069144,"id":"5bd00fac01dee9a7"}|||
 {"type":"TEARDROP","ticket":1069149,"id":"a260b6ec6c640c94"}|||
 {"type":"LINE","ticket":1069152,"id":"489f0c3309d3bff8"}|||
-{"type":"LINE","ticket":1069153,"id":"5ede4d0488a806c6"}||{"partitionId":"","groupId":0,"netName":"PGND","layerId":1,"startX":1860.4343,"startY":-553.346,"endX":2470.2743,"endY":-553.346,"width":39.3701,"locked":false,"zIndex":-1}|
-{"type":"LINE","ticket":1069154,"id":"8cf9eb7019407e54"}||{"partitionId":"","groupId":0,"netName":"PGND","layerId":1,"startX":2470.2743,"startY":-553.346,"endX":2647.8359,"endY":-553.346,"width":39.3701,"locked":false,"zIndex":-1}|
-{"type":"LINE","ticket":1069155,"id":"34d4a45dbb176482"}||{"partitionId":"","groupId":0,"netName":"PGND","layerId":1,"startX":2647.8359,"startY":-553.346,"endX":3257.6759,"endY":-553.346,"width":39.3701,"locked":false,"zIndex":-1}|
-{"type":"TEARDROP","ticket":1069157,"id":"8d58de580e138311"}||{"partitionId":"","netName":"PGND","layerId":1,"path":[1927.4341,-533.6609,"L",1927.4341,-573.031,1924.6353,-573.1125,1922.0046,-573.3532,1919.5243,-573.7474,1917.1769,-574.2894,1914.9449,-574.9735,1912.8107,-575.7941,1908.7654,-577.8219,1904.9006,-580.3274,1901.076,-583.2651,1892.9853,-590.2554,1892.9853,-516.4366,1901.076,-523.4269,1904.9006,-526.3646,1908.7654,-528.8701,1912.8107,-530.8979,1914.9449,-531.7185,1917.1769,-532.4026,1919.5243,-532.9446,1922.0046,-533.3388,1924.6353,-533.5795,1927.4341,-533.6609],"groupId":0,"refs":["5ede4d0488a806c6","7fb8b36fbb930545e41"],"locked":false}|
-{"type":"TEARDROP","ticket":1069158,"id":"708e2a1d3b3ccd2b"}||{"partitionId":"","netName":"PGND","layerId":1,"path":[2403.2745,-573.031,"L",2403.2745,-533.6609,2406.0733,-533.5795,2408.704,-533.3388,2411.1843,-532.9446,2413.5317,-532.4026,2415.7637,-531.7185,2417.8979,-530.8979,2421.9432,-528.8701,2425.808,-526.3646,2429.6326,-523.4269,2437.7233,-516.4366,2437.7233,-590.2554,2429.6326,-583.2651,2425.808,-580.3274,2421.9432,-577.8219,2417.8979,-575.7941,2415.7637,-574.9735,2413.5317,-574.2894,2411.1843,-573.7474,2408.704,-573.3532,2406.0733,-573.1125,2403.2745,-573.031],"groupId":0,"refs":["5ede4d0488a806c6","7fb8b36fbb930545e40"],"locked":false}|
-{"type":"TEARDROP","ticket":1069159,"id":"266f674d89e9375e"}||{"partitionId":"","netName":"PGND","layerId":1,"path":[2537.2741,-533.6609,"L",2537.2741,-573.031,2534.4753,-573.1125,2531.8446,-573.3532,2529.3643,-573.7474,2527.0169,-574.2894,2524.7849,-574.9735,2522.6507,-575.7941,2518.6054,-577.8219,2514.7406,-580.3274,2510.916,-583.2651,2502.8253,-590.2554,2502.8253,-516.4366,2510.916,-523.4269,2514.7406,-526.3646,2518.6054,-528.8701,2522.6507,-530.8979,2524.7849,-531.7185,2527.0169,-532.4026,2529.3643,-532.9446,2531.8446,-533.3388,2534.4753,-533.5795,2537.2741,-533.6609],"groupId":0,"refs":["8cf9eb7019407e54","7fb8b36fbb930545e40"],"locked":false}|
-{"type":"TEARDROP","ticket":1069160,"id":"264da62087ea22b5"}||{"partitionId":"","netName":"PGND","layerId":1,"path":[2580.8361,-573.031,"L",2580.8361,-533.6609,2583.6349,-533.5795,2586.2656,-533.3388,2588.7459,-532.9446,2591.0933,-532.4026,2593.3253,-531.7185,2595.4595,-530.8979,2599.5048,-528.8701,2603.3696,-526.3646,2607.1942,-523.4269,2615.2849,-516.4366,2615.2849,-590.2554,2607.1942,-583.2651,2603.3696,-580.3274,2599.5048,-577.8219,2595.4595,-575.7941,2593.3253,-574.9735,2591.0933,-574.2894,2588.7459,-573.7474,2586.2656,-573.3532,2583.6349,-573.1125,2580.8361,-573.031],"groupId":0,"refs":["8cf9eb7019407e54","39241511342d63f5e41"],"locked":false}|
-{"type":"TEARDROP","ticket":1069161,"id":"d2e4036cd8ea2d25"}||{"partitionId":"","netName":"PGND","layerId":1,"path":[2714.8357,-533.6609,"L",2714.8357,-573.031,2712.0369,-573.1125,2709.4062,-573.3532,2706.9259,-573.7474,2704.5785,-574.2894,2702.3465,-574.9735,2700.2123,-575.7941,2696.167,-577.8219,2692.3022,-580.3274,2688.4776,-583.2651,2680.3869,-590.2554,2680.3869,-516.4366,2688.4776,-523.4269,2692.3022,-526.3646,2696.167,-528.8701,2700.2123,-530.8979,2702.3465,-531.7185,2704.5785,-532.4026,2706.9259,-532.9446,2709.4062,-533.3388,2712.0369,-533.5795,2714.8357,-533.6609],"groupId":0,"refs":["34d4a45dbb176482","39241511342d63f5e41"],"locked":false}|
-{"type":"TEARDROP","ticket":1069162,"id":"4ffa5a50ac6a7fbc"}||{"partitionId":"","netName":"PGND","layerId":1,"path":[3190.6761,-573.031,"L",3190.6761,-533.6609,3193.4749,-533.5795,3196.1056,-533.3388,3198.5859,-532.9446,3200.9333,-532.4026,3203.1653,-531.7185,3205.2995,-530.8979,3209.3448,-528.8701,3213.2096,-526.3646,3217.0342,-523.4269,3225.1249,-516.4366,3225.1249,-590.2554,3217.0342,-583.2651,3213.2096,-580.3274,3209.3448,-577.8219,3205.2995,-575.7941,3203.1653,-574.9735,3200.9333,-574.2894,3198.5859,-573.7474,3196.1056,-573.3532,3193.4749,-573.1125,3190.6761,-573.031],"groupId":0,"refs":["34d4a45dbb176482","39241511342d63f5e40"],"locked":false}|
+{"type":"LINE","ticket":1069153,"id":"5ede4d0488a806c6"}|||
+{"type":"LINE","ticket":1069154,"id":"8cf9eb7019407e54"}|||
+{"type":"LINE","ticket":1069155,"id":"34d4a45dbb176482"}|||
+{"type":"TEARDROP","ticket":1069157,"id":"8d58de580e138311"}|||
+{"type":"TEARDROP","ticket":1069158,"id":"708e2a1d3b3ccd2b"}|||
+{"type":"TEARDROP","ticket":1069159,"id":"266f674d89e9375e"}|||
+{"type":"TEARDROP","ticket":1069160,"id":"264da62087ea22b5"}|||
+{"type":"TEARDROP","ticket":1069161,"id":"d2e4036cd8ea2d25"}|||
+{"type":"TEARDROP","ticket":1069162,"id":"4ffa5a50ac6a7fbc"}|||
 {"type":"LINE","ticket":1069164,"id":"dcb913bb1ceb1b6b"}|||
 {"type":"LINE","ticket":1069165,"id":"6540bd32621a1bbb"}|||
 {"type":"LINE","ticket":1069166,"id":"d2c9469bdbb1c486"}|||
 {"type":"LINE","ticket":1069167,"id":"f4186c102363a619"}|||
-{"type":"LINE","ticket":1069168,"id":"4b9e96d9bbe0f829"}||{"partitionId":"","groupId":0,"netName":"PGND","layerId":1,"startX":2989.9611,"startY":-1073.0328,"endX":2989.9611,"endY":-1682.8728,"width":39.3701,"locked":false,"zIndex":-1}|
-{"type":"LINE","ticket":1069169,"id":"6de7fbeca2048c16"}||{"partitionId":"","groupId":0,"netName":"PGND","layerId":1,"startX":2989.9611,"startY":-1682.8728,"endX":2989.9611,"endY":-1860.4343,"width":39.3701,"locked":false,"zIndex":-1}|
+{"type":"LINE","ticket":1069168,"id":"4b9e96d9bbe0f829"}|||
+{"type":"LINE","ticket":1069169,"id":"6de7fbeca2048c16"}|||
 {"type":"LINE","ticket":1069170,"id":"87af1f0c5705ec38"}|||
-{"type":"TEARDROP","ticket":1069172,"id":"0cca38574ef386a8"}||{"partitionId":"","netName":"PGND","layerId":1,"path":[3009.6461,-1140.0326,"L",2970.2761,-1140.0326,2970.1946,-1137.2338,2969.9539,-1134.6031,2969.5597,-1132.1228,2969.0177,-1129.7754,2968.3336,-1127.5434,2967.513,-1125.4092,2965.4852,-1121.3639,2962.9797,-1117.4991,2960.042,-1113.6745,2953.0517,-1105.5838,3026.8705,-1105.5838,3019.8802,-1113.6745,3016.9425,-1117.4991,3014.437,-1121.3639,3012.4092,-1125.4092,3011.5886,-1127.5434,3010.9045,-1129.7754,3010.3625,-1132.1228,3009.9683,-1134.6031,3009.7276,-1137.2338,3009.6461,-1140.0326],"groupId":0,"refs":["4b9e96d9bbe0f829","e8949fc30503f0dde41"],"locked":false}|
-{"type":"TEARDROP","ticket":1069173,"id":"19816a8dfd769bd1"}||{"partitionId":"","netName":"PGND","layerId":1,"path":[2970.2761,-1615.873,"L",3009.6461,-1615.873,3009.7276,-1618.6718,3009.9683,-1621.3025,3010.3625,-1623.7828,3010.9045,-1626.1302,3011.5886,-1628.3622,3012.4092,-1630.4964,3014.437,-1634.5417,3016.9425,-1638.4065,3019.8802,-1642.2311,3026.8705,-1650.3218,2953.0517,-1650.3218,2960.042,-1642.2311,2962.9797,-1638.4065,2965.4852,-1634.5417,2967.513,-1630.4964,2968.3336,-1628.3622,2969.0177,-1626.1302,2969.5597,-1623.7828,2969.9539,-1621.3025,2970.1946,-1618.6718,2970.2761,-1615.873],"groupId":0,"refs":["4b9e96d9bbe0f829","e8949fc30503f0dde40"],"locked":false}|
-{"type":"TEARDROP","ticket":1069174,"id":"4b0dc0a31c2eb598"}||{"partitionId":"","netName":"PGND","layerId":1,"path":[3009.6461,-1749.8726,"L",2970.2761,-1749.8726,2970.1946,-1747.0738,2969.9539,-1744.4431,2969.5597,-1741.9628,2969.0177,-1739.6154,2968.3336,-1737.3834,2967.513,-1735.2492,2965.4852,-1731.2039,2962.9797,-1727.3391,2960.042,-1723.5145,2953.0517,-1715.4238,3026.8705,-1715.4238,3019.8802,-1723.5145,3016.9425,-1727.3391,3014.437,-1731.2039,3012.4092,-1735.2492,3011.5886,-1737.3834,3010.9045,-1739.6154,3010.3625,-1741.9628,3009.9683,-1744.4431,3009.7276,-1747.0738,3009.6461,-1749.8726],"groupId":0,"refs":["6de7fbeca2048c16","e8949fc30503f0dde40"],"locked":false}|
-{"type":"TEARDROP","ticket":1069175,"id":"71c9cce6b2bf94b5"}||{"partitionId":"","netName":"PGND","layerId":1,"path":[2970.2761,-1793.4345,"L",3009.6461,-1793.4345,3009.7276,-1796.2333,3009.9683,-1798.864,3010.3625,-1801.3443,3010.9045,-1803.6917,3011.5886,-1805.9237,3012.4092,-1808.0579,3014.437,-1812.1032,3016.9425,-1815.968,3019.8802,-1819.7926,3026.8705,-1827.8833,2953.0517,-1827.8833,2960.042,-1819.7926,2962.9797,-1815.968,2965.4852,-1812.1032,2967.513,-1808.0579,2968.3336,-1805.9237,2969.0177,-1803.6917,2969.5597,-1801.3443,2969.9539,-1798.864,2970.1946,-1796.2333,2970.2761,-1793.4345],"groupId":0,"refs":["6de7fbeca2048c16","0aa763dbbd243d0de41"],"locked":false}|
+{"type":"TEARDROP","ticket":1069172,"id":"0cca38574ef386a8"}|||
+{"type":"TEARDROP","ticket":1069173,"id":"19816a8dfd769bd1"}|||
+{"type":"TEARDROP","ticket":1069174,"id":"4b0dc0a31c2eb598"}|||
+{"type":"TEARDROP","ticket":1069175,"id":"71c9cce6b2bf94b5"}|||
 {"type":"TEARDROP","ticket":1069176,"id":"d3609d63ed1cfc53"}|||
 {"type":"LINE","ticket":1069180,"id":"3a64679c44ee030d"}|||
-{"type":"LINE","ticket":1069181,"id":"2e6ed589281c73cb"}||{"partitionId":"","groupId":0,"netName":"PGND","layerId":1,"startX":2989.9611,"startY":-2470.2743,"endX":2989.9611,"endY":-1860.4343,"width":39.3701,"locked":false,"zIndex":-1}|
-{"type":"TEARDROP","ticket":1069185,"id":"2cad311c2890a3b1"}||{"partitionId":"","netName":"PGND","layerId":1,"path":[2970.2761,-2403.2745,"L",3009.6461,-2403.2745,3009.7276,-2406.0733,3009.9683,-2408.704,3010.3625,-2411.1843,3010.9045,-2413.5317,3011.5886,-2415.7637,3012.4092,-2417.8979,3014.437,-2421.9432,3016.9425,-2425.808,3019.8802,-2429.6326,3026.8705,-2437.7233,2953.0517,-2437.7233,2960.042,-2429.6326,2962.9797,-2425.808,2965.4852,-2421.9432,2967.513,-2417.8979,2968.3336,-2415.7637,2969.0177,-2413.5317,2969.5597,-2411.1843,2969.9539,-2408.704,2970.1946,-2406.0733,2970.2761,-2403.2745],"groupId":0,"refs":["2e6ed589281c73cb","0aa763dbbd243d0de40"],"locked":false}|
-{"type":"TEARDROP","ticket":1069186,"id":"245e5b723b0830ee"}||{"partitionId":"","netName":"PGND","layerId":1,"path":[3009.6461,-1927.4341,"L",2970.2761,-1927.4341,2970.1946,-1924.6353,2969.9539,-1922.0046,2969.5597,-1919.5243,2969.0177,-1917.1769,2968.3336,-1914.9449,2967.513,-1912.8107,2965.4852,-1908.7654,2962.9797,-1904.9006,2960.042,-1901.076,2953.0517,-1892.9853,3026.8705,-1892.9853,3019.8802,-1901.076,3016.9425,-1904.9006,3014.437,-1908.7654,3012.4092,-1912.8107,3011.5886,-1914.9449,3010.9045,-1917.1769,3010.3625,-1919.5243,3009.9683,-1922.0046,3009.7276,-1924.6353,3009.6461,-1927.4341],"groupId":0,"refs":["2e6ed589281c73cb","0aa763dbbd243d0de41"],"locked":false}|
+{"type":"LINE","ticket":1069181,"id":"2e6ed589281c73cb"}|||
+{"type":"TEARDROP","ticket":1069185,"id":"2cad311c2890a3b1"}|||
+{"type":"TEARDROP","ticket":1069186,"id":"245e5b723b0830ee"}|||
 {"type":"LINE","ticket":1069188,"id":"d0cd2f9e62500530"}|||
 {"type":"LINE","ticket":1069189,"id":"99f193e96944aab1"}|||
 {"type":"TEARDROP","ticket":1069190,"id":"865a55b7af02206a"}|||
@@ -5551,10 +5763,10 @@
 {"type":"LINE","ticket":1069223,"id":"c37c8c69e14856c7"}|||
 {"type":"TEARDROP","ticket":1069229,"id":"3eebc4ac496e9450"}|||
 {"type":"TEARDROP","ticket":1069230,"id":"d9622cec1c4081ab"}|||
-{"type":"LINE","ticket":1069233,"id":"dea039a76a006daf"}||{"partitionId":"","groupId":0,"netName":"PGND","layerId":1,"startX":2989.9611,"startY":-1073.0328,"endX":3257.6759,"endY":-805.318,"width":39.3701,"locked":false,"zIndex":-1}|
-{"type":"LINE","ticket":1069234,"id":"7c776e62f2f873f1"}||{"partitionId":"","groupId":0,"netName":"PGND","layerId":1,"startX":3257.6759,"startY":-805.318,"endX":3257.6759,"endY":-553.346,"width":39.3701,"locked":false,"zIndex":-1}|
-{"type":"TEARDROP","ticket":1069240,"id":"7a294ba92677a681"}||{"partitionId":"","netName":"PGND","layerId":1,"path":[3023.4177,-1011.7374,"L",3051.2565,-1039.5762,3049.3351,-1041.6129,3047.6451,-1043.6433,3046.17,-1045.6758,3044.8934,-1047.7189,3043.7989,-1049.781,3042.87,-1051.8703,3041.4434,-1056.1647,3040.4823,-1060.6691,3039.8551,-1065.4508,3039.077,-1076.1146,2986.8793,-1023.9169,2997.5431,-1023.1388,3002.3248,-1022.5116,3006.8292,-1021.5505,3011.1236,-1020.1239,3013.2129,-1019.195,3015.275,-1018.1005,3017.3181,-1016.8239,3019.3506,-1015.3488,3021.381,-1013.6588,3023.4177,-1011.7374],"groupId":0,"refs":["dea039a76a006daf","e8949fc30503f0dde41"],"locked":false}|
-{"type":"TEARDROP","ticket":1069241,"id":"c2cb4c3bc32237fc"}||{"partitionId":"","netName":"PGND","layerId":1,"path":[3277.361,-620.3458,"L",3237.9909,-620.3458,3237.9094,-617.547,3237.6687,-614.9163,3237.2745,-612.436,3236.7325,-610.0886,3236.0484,-607.8566,3235.2278,-605.7224,3233.2,-601.6771,3230.6945,-597.8123,3227.7568,-593.9877,3220.7665,-585.897,3294.5853,-585.897,3287.595,-593.9877,3284.6573,-597.8123,3282.1518,-601.6771,3280.124,-605.7224,3279.3034,-607.8566,3278.6193,-610.0886,3278.0773,-612.436,3277.6831,-614.9163,3277.4424,-617.547,3277.361,-620.3458],"groupId":0,"refs":["7c776e62f2f873f1","39241511342d63f5e40"],"locked":false}|
+{"type":"LINE","ticket":1069233,"id":"dea039a76a006daf"}|||
+{"type":"LINE","ticket":1069234,"id":"7c776e62f2f873f1"}|||
+{"type":"TEARDROP","ticket":1069240,"id":"7a294ba92677a681"}|||
+{"type":"TEARDROP","ticket":1069241,"id":"c2cb4c3bc32237fc"}|||
 {"type":"NET","ticket":1069466,"id":"[\"NET\",\"$12N97\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
 {"type":"NET","ticket":1069467,"id":"[\"NET\",\"$12N87\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
 {"type":"NET","ticket":1069468,"id":"[\"NET\",\"$12N88\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
@@ -5589,34 +5801,34 @@
 {"type":"ATTR","ticket":1069913,"id":"8d4c47936e4ebd8fe16"}||{"partitionId":"","groupID":0,"parentId":"8d4c47936e4ebd8f","layerId":3,"x":710,"y":-2735,"key":"Designator","value":"R7","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":360,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":16,"specialColor":null}|
 {"type":"ATTR","ticket":1069914,"id":"8d4c47936e4ebd8fe0"}||{"partitionId":"","groupID":0,"parentId":"8d4c47936e4ebd8f","layerId":3,"x":null,"y":null,"key":"Device","value":"6c6d07510252ff24","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":180,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
 {"type":"LINE","ticket":1070006,"id":"8c794b9f7a6178cc"}|||
-{"type":"LINE","ticket":1070007,"id":"470f4a4c11cd1004"}||{"partitionId":"","groupId":0,"netName":"PGND","layerId":1,"startX":1635,"startY":-553.346,"endX":1740,"endY":-553.346,"width":39.3701,"locked":false,"zIndex":-1}|
-{"type":"LINE","ticket":1070008,"id":"6355859b056ad3b1"}||{"partitionId":"","groupId":0,"netName":"PGND","layerId":1,"startX":1740,"startY":-553.346,"endX":1860.4343,"endY":-553.346,"width":39.3701,"locked":false,"zIndex":-1}|
-{"type":"TEARDROP","ticket":1070010,"id":"2b56d4b97e3cb061"}||{"partitionId":"","netName":"PGND","layerId":1,"path":[1728.0707,-533.6609,"L",1728.0707,-573.031,"ARC",18.3671,1669.0155,-582.5785,"L",1669.0155,-524.1135,"ARC",18.3671,1728.0707,-533.6609],"groupId":0,"refs":["470f4a4c11cd1004","7af24189c6397b53e8"],"locked":false}|
-{"type":"TEARDROP","ticket":1070011,"id":"063d21611440afb6"}||{"partitionId":"","netName":"PGND","layerId":1,"path":[1647.4604,-573.031,"L",1647.4604,-533.6609,"ARC",7.9139,1706.5155,-529.576,"L",1706.5155,-577.116,"ARC",7.9139,1647.4604,-573.031],"groupId":0,"refs":["470f4a4c11cd1004","3e69582c7844cd50e11"],"locked":false}|
-{"type":"TEARDROP","ticket":1070012,"id":"9ce7d81faa7176fd"}||{"partitionId":"","netName":"PGND","layerId":1,"path":[1832.5397,-533.6609,"L",1832.5397,-573.031,"ARC",7.9139,1773.4845,-577.116,"L",1773.4845,-529.576,"ARC",7.9139,1832.5397,-533.6609],"groupId":0,"refs":["6355859b056ad3b1","3e69582c7844cd50e11"],"locked":false}|
-{"type":"TEARDROP","ticket":1070013,"id":"b8f22c5b1eb31b1f"}||{"partitionId":"","netName":"PGND","layerId":1,"path":[1793.4345,-573.031,"L",1793.4345,-533.6609,1796.2333,-533.5795,1798.864,-533.3388,1801.3443,-532.9446,1803.6917,-532.4026,1805.9237,-531.7185,1808.0579,-530.8979,1812.1032,-528.8701,1815.968,-526.3646,1819.7926,-523.4269,1827.8833,-516.4366,1827.8833,-590.2554,1819.7926,-583.2651,1815.968,-580.3274,1812.1032,-577.8219,1808.0579,-575.7941,1805.9237,-574.9735,1803.6917,-574.2894,1801.3443,-573.7474,1798.864,-573.3532,1796.2333,-573.1125,1793.4345,-573.031],"groupId":0,"refs":["6355859b056ad3b1","7fb8b36fbb930545e41"],"locked":false}|
-{"type":"LINE","ticket":1070081,"id":"83fd3763b1fdf1a3"}||{"partitionId":"","groupId":0,"netName":"CHS_GND","layerId":1,"startX":553.346,"startY":-2470.2743,"endX":553.346,"endY":-1860.4343,"width":39.3701,"locked":false,"zIndex":-1}|
-{"type":"TEARDROP","ticket":1070082,"id":"e3a852dbef228ef7"}||{"partitionId":"","netName":"CHS_GND","layerId":1,"path":[533.6609,-2403.2745,"L",573.031,-2403.2745,573.1125,-2406.0733,573.3532,-2408.704,573.7474,-2411.1843,574.2894,-2413.5317,574.9735,-2415.7637,575.7941,-2417.8979,577.8219,-2421.9432,580.3274,-2425.808,583.2651,-2429.6326,590.2554,-2437.7233,516.4366,-2437.7233,523.4269,-2429.6326,526.3646,-2425.808,528.8701,-2421.9432,530.8979,-2417.8979,531.7185,-2415.7637,532.4026,-2413.5317,532.9446,-2411.1843,533.3388,-2408.704,533.5795,-2406.0733,533.6609,-2403.2745],"groupId":0,"refs":["83fd3763b1fdf1a3","abb2e00fa2401e48e41"],"locked":false}|
-{"type":"TEARDROP","ticket":1070083,"id":"66f362a98a691a68"}||{"partitionId":"","netName":"CHS_GND","layerId":1,"path":[573.031,-1927.4341,"L",533.6609,-1927.4341,533.5795,-1924.6353,533.3388,-1922.0046,532.9446,-1919.5243,532.4026,-1917.1769,531.7185,-1914.9449,530.8979,-1912.8107,528.8701,-1908.7654,526.3646,-1904.9006,523.4269,-1901.076,516.4366,-1892.9853,590.2554,-1892.9853,583.2651,-1901.076,580.3274,-1904.9006,577.8219,-1908.7654,575.7941,-1912.8107,574.9735,-1914.9449,574.2894,-1917.1769,573.7474,-1919.5243,573.3532,-1922.0046,573.1125,-1924.6353,573.031,-1927.4341],"groupId":0,"refs":["83fd3763b1fdf1a3","abb2e00fa2401e48e40"],"locked":false}|
-{"type":"LINE","ticket":1070085,"id":"cd73517a294037ad"}||{"partitionId":"","groupId":0,"netName":"CHS_GND","layerId":1,"startX":553.346,"startY":-2470.2743,"endX":653.146,"endY":-2470.2743,"width":39.3701,"locked":false,"zIndex":-1}|
-{"type":"LINE","ticket":1070086,"id":"ae627571910b5764"}||{"partitionId":"","groupId":0,"netName":"CHS_GND","layerId":1,"startX":653.146,"startY":-2470.2743,"endX":783.266,"endY":-2340.1543,"width":39.3701,"locked":false,"zIndex":-1}|
-{"type":"TEARDROP","ticket":1070087,"id":"59d89bd9598c9604"}||{"partitionId":"","netName":"CHS_GND","layerId":1,"path":[620.3458,-2450.5892,"L",620.3458,-2489.9593,617.547,-2490.0408,614.9163,-2490.2815,612.436,-2490.6757,610.0886,-2491.2177,607.8566,-2491.9018,605.7224,-2492.7224,601.6771,-2494.7502,597.8123,-2497.2557,593.9877,-2500.1934,585.897,-2507.1837,585.897,-2433.3649,593.9877,-2440.3552,597.8123,-2443.2929,601.6771,-2445.7984,605.7224,-2447.8262,607.8566,-2448.6468,610.0886,-2449.3309,612.436,-2449.8729,614.9163,-2450.2671,617.547,-2450.5078,620.3458,-2450.5892],"groupId":0,"refs":["cd73517a294037ad","abb2e00fa2401e48e41"],"locked":false}|
-{"type":"TEARDROP","ticket":1070088,"id":"6fffa6b522f21996"}||{"partitionId":"","netName":"CHS_GND","layerId":1,"path":[766.8648,-2384.3944,"L",739.0259,-2356.5555,743.6563,-2351.6968,745.781,-2349.2418,747.6898,-2346.8187,749.316,-2344.4644,750.5928,-2342.2157,751.4537,-2340.1092,751.8318,-2338.1819,785.2384,-2371.5885,783.3111,-2371.9666,781.2046,-2372.8275,778.9559,-2374.1043,776.6016,-2375.7305,774.1785,-2377.6393,771.7235,-2379.764,766.8648,-2384.3944],"groupId":0,"refs":["ae627571910b5764","abb2e00fa2401e48e35"],"locked":false}|
+{"type":"LINE","ticket":1070007,"id":"470f4a4c11cd1004"}|||
+{"type":"LINE","ticket":1070008,"id":"6355859b056ad3b1"}|||
+{"type":"TEARDROP","ticket":1070010,"id":"2b56d4b97e3cb061"}|||
+{"type":"TEARDROP","ticket":1070011,"id":"063d21611440afb6"}|||
+{"type":"TEARDROP","ticket":1070012,"id":"9ce7d81faa7176fd"}|||
+{"type":"TEARDROP","ticket":1070013,"id":"b8f22c5b1eb31b1f"}|||
+{"type":"LINE","ticket":1070081,"id":"83fd3763b1fdf1a3"}|||
+{"type":"TEARDROP","ticket":1070082,"id":"e3a852dbef228ef7"}|||
+{"type":"TEARDROP","ticket":1070083,"id":"66f362a98a691a68"}|||
+{"type":"LINE","ticket":1070085,"id":"cd73517a294037ad"}|||
+{"type":"LINE","ticket":1070086,"id":"ae627571910b5764"}|||
+{"type":"TEARDROP","ticket":1070087,"id":"59d89bd9598c9604"}|||
+{"type":"TEARDROP","ticket":1070088,"id":"6fffa6b522f21996"}|||
 {"type":"LINE","ticket":1070090,"id":"9b3cb9870a704ab3"}|||
-{"type":"LINE","ticket":1070091,"id":"b5f1a0e368849d54"}||{"partitionId":"","groupId":0,"netName":"CHS_GND","layerId":1,"startX":553.346,"startY":-2690,"endX":553.346,"endY":-2580,"width":39.3701,"locked":false,"zIndex":-1}|
-{"type":"LINE","ticket":1070092,"id":"6fd9e6f27cc9024f"}||{"partitionId":"","groupId":0,"netName":"CHS_GND","layerId":1,"startX":553.346,"startY":-2580,"endX":553.346,"endY":-2470.2743,"width":39.3701,"locked":false,"zIndex":-1}|
-{"type":"TEARDROP","ticket":1070094,"id":"7abee6981a7dbaac"}||{"partitionId":"","netName":"CHS_GND","layerId":1,"path":[533.661,-2597.4603,"L",573.031,-2597.4603,"ARC",7.9139,577.116,-2656.5155,"L",529.576,-2656.5155,"ARC",7.9139,533.661,-2597.4603],"groupId":0,"refs":["b5f1a0e368849d54","8d4c47936e4ebd8fe11"],"locked":false}|
-{"type":"TEARDROP","ticket":1070095,"id":"383d38350136e264"}||{"partitionId":"","netName":"CHS_GND","layerId":1,"path":[573.031,-2673.0706,"L",533.661,-2673.0706,"ARC",18.3671,524.1135,-2614.0155,"L",582.5785,-2614.0155,"ARC",18.3671,573.031,-2673.0706],"groupId":0,"refs":["b5f1a0e368849d54","5dd08d0cad15445be8"],"locked":false}|
-{"type":"TEARDROP","ticket":1070096,"id":"5a6b92e06aa5c461"}||{"partitionId":"","netName":"CHS_GND","layerId":1,"path":[533.661,-2486.9293,"L",573.031,-2486.9293,"ARC",18.3671,582.5785,-2545.9845,"L",524.1135,-2545.9845,"ARC",18.3671,533.6609,-2486.9293],"groupId":0,"refs":["6fd9e6f27cc9024f","5dd08d0cad15445be8"],"locked":false}|
-{"type":"TEARDROP","ticket":1070097,"id":"3235ade491087910"}||{"partitionId":"","netName":"CHS_GND","layerId":1,"path":[573.031,-2537.2741,"L",533.661,-2537.2741,533.5795,-2534.4753,533.3388,-2531.8446,532.9446,-2529.3643,532.4026,-2527.0169,531.7185,-2524.7849,530.8979,-2522.6507,528.8701,-2518.6054,526.3646,-2514.7406,523.4269,-2510.916,516.4366,-2502.8253,590.2554,-2502.8253,583.2651,-2510.916,580.3274,-2514.7406,577.8219,-2518.6054,575.7941,-2522.6507,574.9735,-2524.7849,574.2894,-2527.0169,573.7474,-2529.3643,573.3532,-2531.8446,573.1125,-2534.4753,573.031,-2537.2741],"groupId":0,"refs":["6fd9e6f27cc9024f","abb2e00fa2401e48e41"],"locked":false}|
+{"type":"LINE","ticket":1070091,"id":"b5f1a0e368849d54"}|||
+{"type":"LINE","ticket":1070092,"id":"6fd9e6f27cc9024f"}|||
+{"type":"TEARDROP","ticket":1070094,"id":"7abee6981a7dbaac"}|||
+{"type":"TEARDROP","ticket":1070095,"id":"383d38350136e264"}|||
+{"type":"TEARDROP","ticket":1070096,"id":"5a6b92e06aa5c461"}|||
+{"type":"TEARDROP","ticket":1070097,"id":"3235ade491087910"}|||
 {"type":"NET","ticket":1070264,"id":"[\"NET\",\"$1N104\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
 {"type":"NET","ticket":1070265,"id":"[\"NET\",\"$1N105\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
 {"type":"PAD_NET","ticket":1070278,"id":"[\"PAD_NET\",\"1807dd2cf0719376\",\"2\",\"e14\"]"}||{"partitionId":"","padNet":"GND","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1070279,"id":"[\"PAD_NET\",\"1807dd2cf0719376\",\"1\",\"e15\"]"}||{"partitionId":"","padNet":"$1N105","padLen":null,"propagationDelay":null,"attrsMap":{}}|
-{"type":"COMPONENT","ticket":1070280,"id":"1807dd2cf0719376"}||{"partitionId":"","groupId":0,"layerId":2,"x":2605,"y":-2115,"angle":0,"attrs":{"Reuse Block":"","Group ID":"","Channel ID":"$1I76","Unique ID":"gge343","DeviceName":"{\"name\":\"CAP_0603\",\"source\":\"\",\"uuid\":\"dae7b32ee56b1ea8\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"1807dd2cf0719376e14":{"pinClass":"","differentialPairClass":""},"1807dd2cf0719376e15":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
-{"type":"ATTR","ticket":1070283,"id":"1807dd2cf0719376e17"}||{"partitionId":"","groupID":0,"parentId":"1807dd2cf0719376","layerId":4,"x":null,"y":null,"key":"Footprint","value":"688c670bd80d354f","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":180,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":17,"specialColor":null}|
-{"type":"ATTR","ticket":1070284,"id":"1807dd2cf0719376e18"}||{"partitionId":"","groupID":0,"parentId":"1807dd2cf0719376","layerId":4,"x":2665.004,"y":-2080.003,"key":"Designator","value":"C13","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":360,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":18,"specialColor":null}|
-{"type":"ATTR","ticket":1070285,"id":"1807dd2cf0719376e0"}||{"partitionId":"","groupID":0,"parentId":"1807dd2cf0719376","layerId":4,"x":null,"y":null,"key":"Device","value":"dae7b32ee56b1ea8","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":180,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"COMPONENT","ticket":1070280,"id":"1807dd2cf0719376"}||{"partitionId":"","groupId":0,"layerId":1,"x":2605,"y":-2130,"angle":180,"attrs":{"Reuse Block":"","Group ID":"","Channel ID":"$1I76","Unique ID":"gge343","DeviceName":"{\"name\":\"CAP_0603\",\"source\":\"\",\"uuid\":\"dae7b32ee56b1ea8\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"1807dd2cf0719376e14":{"pinClass":"","differentialPairClass":""},"1807dd2cf0719376e15":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
+{"type":"ATTR","ticket":1070283,"id":"1807dd2cf0719376e17"}||{"partitionId":"","groupID":0,"parentId":"1807dd2cf0719376","layerId":3,"x":null,"y":null,"key":"Footprint","value":"688c670bd80d354f","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":180,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":17,"specialColor":null}|
+{"type":"ATTR","ticket":1070284,"id":"1807dd2cf0719376e18"}||{"partitionId":"","groupID":0,"parentId":"1807dd2cf0719376","layerId":3,"x":2544.996,"y":-2095.003,"key":"Designator","value":"C13","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":360,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":18,"specialColor":null}|
+{"type":"ATTR","ticket":1070285,"id":"1807dd2cf0719376e0"}||{"partitionId":"","groupID":0,"parentId":"1807dd2cf0719376","layerId":3,"x":null,"y":null,"key":"Device","value":"dae7b32ee56b1ea8","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":180,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
 {"type":"RULE_SELECTOR","ticket":1070346,"id":"[\"RULE_SELECTOR\",[\"NET\",\"+3V3_FB\"]]"}|||
 {"type":"RULE_SELECTOR","ticket":1070348,"id":"[\"RULE_SELECTOR\",[\"NET\",\"$1N83\"]]"}|||
 {"type":"NET","ticket":1070933,"id":"[\"NET\",\"VBUS\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
@@ -5624,9 +5836,9 @@
 {"type":"NET","ticket":1070935,"id":"[\"NET\",\"DP_M\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
 {"type":"PAD_NET","ticket":1070947,"id":"[\"PAD_NET\",\"167db4daafba9bfb\",\"2\",\"e14\"]"}||{"partitionId":"","padNet":"VBUS","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1070948,"id":"[\"PAD_NET\",\"167db4daafba9bfb\",\"1\",\"e15\"]"}||{"partitionId":"","padNet":"GND","padLen":null,"propagationDelay":null,"attrsMap":{}}|
-{"type":"COMPONENT","ticket":1070949,"id":"167db4daafba9bfb"}||{"partitionId":"","groupId":0,"layerId":1,"x":1060,"y":-605,"angle":0,"attrs":{"Reuse Block":"","Group ID":"","Channel ID":"$12I110","Unique ID":"gge346","DeviceName":"{\"name\":\"CAP_0603\",\"source\":\"\",\"uuid\":\"dae7b32ee56b1ea8\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"167db4daafba9bfbe14":{"pinClass":"","differentialPairClass":""},"167db4daafba9bfbe15":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
+{"type":"COMPONENT","ticket":1070949,"id":"167db4daafba9bfb"}||{"partitionId":"","groupId":0,"layerId":1,"x":1065,"y":-565,"angle":0,"attrs":{"Reuse Block":"","Group ID":"","Channel ID":"$12I110","Unique ID":"gge346","DeviceName":"{\"name\":\"CAP_0603\",\"source\":\"\",\"uuid\":\"dae7b32ee56b1ea8\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"167db4daafba9bfbe14":{"pinClass":"","differentialPairClass":""},"167db4daafba9bfbe15":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
 {"type":"ATTR","ticket":1070952,"id":"167db4daafba9bfbe17"}||{"partitionId":"","groupID":0,"parentId":"167db4daafba9bfb","layerId":3,"x":null,"y":null,"key":"Footprint","value":"688c670bd80d354f","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":17,"specialColor":null}|
-{"type":"ATTR","ticket":1070953,"id":"167db4daafba9bfbe18"}||{"partitionId":"","groupID":0,"parentId":"167db4daafba9bfb","layerId":3,"x":1000.279,"y":-567.043,"key":"Designator","value":"C14","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":18,"specialColor":null}|
+{"type":"ATTR","ticket":1070953,"id":"167db4daafba9bfbe18"}||{"partitionId":"","groupID":0,"parentId":"167db4daafba9bfb","layerId":3,"x":930,"y":-590,"key":"Designator","value":"C14","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":18,"specialColor":null}|
 {"type":"ATTR","ticket":1070954,"id":"167db4daafba9bfbe0"}||{"partitionId":"","groupID":0,"parentId":"167db4daafba9bfb","layerId":3,"x":null,"y":null,"key":"Device","value":"dae7b32ee56b1ea8","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
 {"type":"PAD_NET","ticket":1070955,"id":"[\"PAD_NET\",\"2c36b0720da31718\",\"1\",\"e38\"]"}||{"partitionId":"","padNet":"","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1070956,"id":"[\"PAD_NET\",\"2c36b0720da31718\",\"2\",\"e39\"]"}||{"partitionId":"","padNet":"","padLen":null,"propagationDelay":null,"attrsMap":{}}|
@@ -5643,7 +5855,7 @@
 {"type":"PAD_NET","ticket":1070967,"id":"[\"PAD_NET\",\"2c36b0720da31718\",\"13\",\"e50\"]"}||{"partitionId":"","padNet":"","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1070968,"id":"[\"PAD_NET\",\"2c36b0720da31718\",\"14\",\"e51\"]"}||{"partitionId":"","padNet":"","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1070969,"id":"[\"PAD_NET\",\"2c36b0720da31718\",\"15\",\"e52\"]"}||{"partitionId":"","padNet":"VBUS","padLen":null,"propagationDelay":null,"attrsMap":{}}|
-{"type":"PAD_NET","ticket":1070970,"id":"[\"PAD_NET\",\"2c36b0720da31718\",\"16\",\"e53\"]"}||{"partitionId":"","padNet":"","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":1070970,"id":"[\"PAD_NET\",\"2c36b0720da31718\",\"16\",\"e53\"]"}||{"partitionId":"","padNet":"$12N170","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1070971,"id":"[\"PAD_NET\",\"2c36b0720da31718\",\"17\",\"e54\"]"}||{"partitionId":"","padNet":"GND","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"COMPONENT","ticket":1070972,"id":"2c36b0720da31718"}||{"partitionId":"","groupId":0,"layerId":1,"x":1210,"y":-595,"angle":0,"attrs":{"Reuse Block":"","Group ID":"","Channel ID":"$12I106","Unique ID":"gge344","DeviceName":"{\"name\":\"CH334P\",\"source\":\"\",\"uuid\":\"5d8f19a4bb167e74\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"2c36b0720da31718e38":{"pinClass":"","differentialPairClass":""},"2c36b0720da31718e39":{"pinClass":"","differentialPairClass":""},"2c36b0720da31718e40":{"pinClass":"","differentialPairClass":""},"2c36b0720da31718e41":{"pinClass":"","differentialPairClass":""},"2c36b0720da31718e42":{"pinClass":"","differentialPairClass":""},"2c36b0720da31718e43":{"pinClass":"","differentialPairClass":""},"2c36b0720da31718e44":{"pinClass":"","differentialPairClass":""},"2c36b0720da31718e45":{"pinClass":"","differentialPairClass":""},"2c36b0720da31718e46":{"pinClass":"","differentialPairClass":""},"2c36b0720da31718e47":{"pinClass":"","differentialPairClass":""},"2c36b0720da31718e48":{"pinClass":"","differentialPairClass":""},"2c36b0720da31718e49":{"pinClass":"","differentialPairClass":""},"2c36b0720da31718e50":{"pinClass":"","differentialPairClass":""},"2c36b0720da31718e51":{"pinClass":"","differentialPairClass":""},"2c36b0720da31718e52":{"pinClass":"","differentialPairClass":""},"2c36b0720da31718e53":{"pinClass":"","differentialPairClass":""},"2c36b0720da31718e54":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
 {"type":"ATTR","ticket":1070990,"id":"2c36b0720da31718e66"}||{"partitionId":"","groupID":0,"parentId":"2c36b0720da31718","layerId":3,"x":null,"y":null,"key":"Footprint","value":"55189da75035b830","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":66,"specialColor":null}|
@@ -5819,15 +6031,15 @@
 {"type":"NET","ticket":1075464,"id":"[\"NET\",\"$1N122\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
 {"type":"PAD_NET","ticket":1075497,"id":"[\"PAD_NET\",\"b006b8c4a97dcd57\",\"2\",\"e14\"]"}||{"partitionId":"","padNet":"GND","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1075498,"id":"[\"PAD_NET\",\"b006b8c4a97dcd57\",\"1\",\"e15\"]"}||{"partitionId":"","padNet":"$1N113","padLen":null,"propagationDelay":null,"attrsMap":{}}|
-{"type":"COMPONENT","ticket":1075499,"id":"b006b8c4a97dcd57"}||{"partitionId":"","groupId":0,"layerId":2,"x":2589.983,"y":-1411.3089,"angle":180,"attrs":{"Reuse Block":"","Group ID":"","Channel ID":"$1I81","Unique ID":"gge327_2","DeviceName":"{\"name\":\"CAP_0603\",\"source\":\"\",\"uuid\":\"dae7b32ee56b1ea8\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"b006b8c4a97dcd57e14":{"pinClass":"","differentialPairClass":""},"b006b8c4a97dcd57e15":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
-{"type":"ATTR","ticket":1075502,"id":"b006b8c4a97dcd57e17"}||{"partitionId":"","groupID":0,"parentId":"b006b8c4a97dcd57","layerId":4,"x":null,"y":null,"key":"Footprint","value":"688c670bd80d354f","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":17,"specialColor":null}|
-{"type":"ATTR","ticket":1075503,"id":"b006b8c4a97dcd57e18"}||{"partitionId":"","groupID":0,"parentId":"b006b8c4a97dcd57","layerId":4,"x":2649.704,"y":-1373.3519,"key":"Designator","value":"C3","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":18,"specialColor":null}|
-{"type":"ATTR","ticket":1075504,"id":"b006b8c4a97dcd57e0"}||{"partitionId":"","groupID":0,"parentId":"b006b8c4a97dcd57","layerId":4,"x":null,"y":null,"key":"Device","value":"dae7b32ee56b1ea8","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"COMPONENT","ticket":1075499,"id":"b006b8c4a97dcd57"}||{"partitionId":"","groupId":0,"layerId":1,"x":2589.983,"y":-1411.3089,"angle":180,"attrs":{"Reuse Block":"","Group ID":"","Channel ID":"$1I81","Unique ID":"gge327_2","DeviceName":"{\"name\":\"CAP_0603\",\"source\":\"\",\"uuid\":\"dae7b32ee56b1ea8\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"b006b8c4a97dcd57e14":{"pinClass":"","differentialPairClass":""},"b006b8c4a97dcd57e15":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
+{"type":"ATTR","ticket":1075502,"id":"b006b8c4a97dcd57e17"}||{"partitionId":"","groupID":0,"parentId":"b006b8c4a97dcd57","layerId":3,"x":null,"y":null,"key":"Footprint","value":"688c670bd80d354f","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":180,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":17,"specialColor":null}|
+{"type":"ATTR","ticket":1075503,"id":"b006b8c4a97dcd57e18"}||{"partitionId":"","groupID":0,"parentId":"b006b8c4a97dcd57","layerId":3,"x":2535,"y":-1490,"key":"Designator","value":"C3","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":360,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":18,"specialColor":null}|
+{"type":"ATTR","ticket":1075504,"id":"b006b8c4a97dcd57e0"}||{"partitionId":"","groupID":0,"parentId":"b006b8c4a97dcd57","layerId":3,"x":null,"y":null,"key":"Device","value":"dae7b32ee56b1ea8","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":180,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
 {"type":"PAD_NET","ticket":1075505,"id":"[\"PAD_NET\",\"ebd0f684d536f791\",\"2\",\"e14\"]"}||{"partitionId":"","padNet":"GND","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1075506,"id":"[\"PAD_NET\",\"ebd0f684d536f791\",\"1\",\"e15\"]"}||{"partitionId":"","padNet":"$1N118","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"COMPONENT","ticket":1075507,"id":"ebd0f684d536f791"}||{"partitionId":"","groupId":0,"layerId":2,"x":2945.852,"y":-987.5009,"angle":180,"attrs":{"Reuse Block":"","Group ID":"","Channel ID":"$1I84","Unique ID":"gge327_3","DeviceName":"{\"name\":\"CAP_0603\",\"source\":\"\",\"uuid\":\"dae7b32ee56b1ea8\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"ebd0f684d536f791e14":{"pinClass":"","differentialPairClass":""},"ebd0f684d536f791e15":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
 {"type":"ATTR","ticket":1075510,"id":"ebd0f684d536f791e17"}||{"partitionId":"","groupID":0,"parentId":"ebd0f684d536f791","layerId":4,"x":null,"y":null,"key":"Footprint","value":"688c670bd80d354f","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":17,"specialColor":null}|
-{"type":"ATTR","ticket":1075511,"id":"ebd0f684d536f791e18"}||{"partitionId":"","groupID":0,"parentId":"ebd0f684d536f791","layerId":4,"x":3005.573,"y":-949.5439,"key":"Designator","value":"C4","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":18,"specialColor":null}|
+{"type":"ATTR","ticket":1075511,"id":"ebd0f684d536f791e18"}||{"partitionId":"","groupID":0,"parentId":"ebd0f684d536f791","layerId":4,"x":3000,"y":-945,"key":"Designator","value":"C4","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":18,"specialColor":null}|
 {"type":"ATTR","ticket":1075512,"id":"ebd0f684d536f791e0"}||{"partitionId":"","groupID":0,"parentId":"ebd0f684d536f791","layerId":4,"x":null,"y":null,"key":"Device","value":"dae7b32ee56b1ea8","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
 {"type":"PAD_NET","ticket":1075513,"id":"[\"PAD_NET\",\"b1c7bcd4bc8043ed\",\"2\",\"e14\"]"}||{"partitionId":"","padNet":"GND","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1075514,"id":"[\"PAD_NET\",\"b1c7bcd4bc8043ed\",\"1\",\"e15\"]"}||{"partitionId":"","padNet":"$1N107","padLen":null,"propagationDelay":null,"attrsMap":{}}|
@@ -5849,10 +6061,10 @@
 {"type":"ATTR","ticket":1075536,"id":"80d6409123c2a78fe0"}||{"partitionId":"","groupID":0,"parentId":"80d6409123c2a78f","layerId":3,"x":null,"y":null,"key":"Device","value":"dae7b32ee56b1ea8","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
 {"type":"PAD_NET","ticket":1075537,"id":"[\"PAD_NET\",\"97e8a3cd2e2be892\",\"2\",\"e14\"]"}||{"partitionId":"","padNet":"GND","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1075538,"id":"[\"PAD_NET\",\"97e8a3cd2e2be892\",\"1\",\"e15\"]"}||{"partitionId":"","padNet":"$1N112","padLen":null,"propagationDelay":null,"attrsMap":{}}|
-{"type":"COMPONENT","ticket":1075539,"id":"97e8a3cd2e2be892"}||{"partitionId":"","groupId":0,"layerId":2,"x":2589.983,"y":-1325.7129,"angle":180,"attrs":{"Reuse Block":"","Group ID":"","Channel ID":"$1I82","Unique ID":"gge343_2","DeviceName":"{\"name\":\"CAP_0603\",\"source\":\"\",\"uuid\":\"dae7b32ee56b1ea8\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"97e8a3cd2e2be892e14":{"pinClass":"","differentialPairClass":""},"97e8a3cd2e2be892e15":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
-{"type":"ATTR","ticket":1075542,"id":"97e8a3cd2e2be892e17"}||{"partitionId":"","groupID":0,"parentId":"97e8a3cd2e2be892","layerId":4,"x":null,"y":null,"key":"Footprint","value":"688c670bd80d354f","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":17,"specialColor":null}|
-{"type":"ATTR","ticket":1075543,"id":"97e8a3cd2e2be892e18"}||{"partitionId":"","groupID":0,"parentId":"97e8a3cd2e2be892","layerId":4,"x":2649.704,"y":-1287.7559,"key":"Designator","value":"C19","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":18,"specialColor":null}|
-{"type":"ATTR","ticket":1075544,"id":"97e8a3cd2e2be892e0"}||{"partitionId":"","groupID":0,"parentId":"97e8a3cd2e2be892","layerId":4,"x":null,"y":null,"key":"Device","value":"dae7b32ee56b1ea8","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"COMPONENT","ticket":1075539,"id":"97e8a3cd2e2be892"}||{"partitionId":"","groupId":0,"layerId":1,"x":2589.983,"y":-1325.7129,"angle":180,"attrs":{"Reuse Block":"","Group ID":"","Channel ID":"$1I82","Unique ID":"gge343_2","DeviceName":"{\"name\":\"CAP_0603\",\"source\":\"\",\"uuid\":\"dae7b32ee56b1ea8\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"97e8a3cd2e2be892e14":{"pinClass":"","differentialPairClass":""},"97e8a3cd2e2be892e15":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
+{"type":"ATTR","ticket":1075542,"id":"97e8a3cd2e2be892e17"}||{"partitionId":"","groupID":0,"parentId":"97e8a3cd2e2be892","layerId":3,"x":null,"y":null,"key":"Footprint","value":"688c670bd80d354f","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":180,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":17,"specialColor":null}|
+{"type":"ATTR","ticket":1075543,"id":"97e8a3cd2e2be892e18"}||{"partitionId":"","groupID":0,"parentId":"97e8a3cd2e2be892","layerId":3,"x":2535,"y":-1295,"key":"Designator","value":"C19","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":360,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":18,"specialColor":null}|
+{"type":"ATTR","ticket":1075544,"id":"97e8a3cd2e2be892e0"}||{"partitionId":"","groupID":0,"parentId":"97e8a3cd2e2be892","layerId":3,"x":null,"y":null,"key":"Device","value":"dae7b32ee56b1ea8","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":180,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
 {"type":"PAD_NET","ticket":1075545,"id":"[\"PAD_NET\",\"a54cff6eaceccae9\",\"2\",\"e14\"]"}||{"partitionId":"","padNet":"GND","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1075546,"id":"[\"PAD_NET\",\"a54cff6eaceccae9\",\"1\",\"e15\"]"}||{"partitionId":"","padNet":"$1N117","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"COMPONENT","ticket":1075547,"id":"a54cff6eaceccae9"}||{"partitionId":"","groupId":0,"layerId":2,"x":2945.852,"y":-901.9049,"angle":180,"attrs":{"Reuse Block":"","Group ID":"","Channel ID":"$1I85","Unique ID":"gge343_3","DeviceName":"{\"name\":\"CAP_0603\",\"source\":\"\",\"uuid\":\"dae7b32ee56b1ea8\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"a54cff6eaceccae9e14":{"pinClass":"","differentialPairClass":""},"a54cff6eaceccae9e15":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
@@ -5871,13 +6083,13 @@
 {"type":"RULE_SELECTOR","ticket":1075647,"id":"[\"RULE_SELECTOR\",[\"NET\",\"$1N89\"]]"}|||
 {"type":"NET","ticket":1076942,"id":"[\"NET\",\"$12N152\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
 {"type":"PAD_NET","ticket":1076988,"id":"[\"PAD_NET\",\"ef2a8e15736bb902\",\"2\",\"e7\"]"}||{"partitionId":"","padNet":"ESP_3V3","padLen":null,"propagationDelay":null,"attrsMap":{}}|
-{"type":"PAD_NET","ticket":1076989,"id":"[\"PAD_NET\",\"ef2a8e15736bb902\",\"1\",\"e8\"]"}||{"partitionId":"","padNet":"ESP_CLK","padLen":null,"propagationDelay":null,"attrsMap":{}}|
-{"type":"COMPONENT","ticket":1076990,"id":"ef2a8e15736bb902"}||{"partitionId":"","groupId":0,"layerId":1,"x":760,"y":-1290,"angle":0,"attrs":{"Reuse Block":"","Group ID":"","Channel ID":"$12I128","Unique ID":"gge353","DeviceName":"{\"name\":\"Res_0603\",\"source\":\"\",\"uuid\":\"e38391286c5d2403\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"ef2a8e15736bb902e7":{"pinClass":"","differentialPairClass":""},"ef2a8e15736bb902e8":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
+{"type":"PAD_NET","ticket":1076989,"id":"[\"PAD_NET\",\"ef2a8e15736bb902\",\"1\",\"e8\"]"}||{"partitionId":"","padNet":"ESP_CS","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"COMPONENT","ticket":1076990,"id":"ef2a8e15736bb902"}||{"partitionId":"","groupId":0,"layerId":1,"x":755,"y":-1255,"angle":0,"attrs":{"Reuse Block":"","Group ID":"","Channel ID":"$12I147","Unique ID":"gge353","DeviceName":"{\"name\":\"Res_0603\",\"source\":\"\",\"uuid\":\"e38391286c5d2403\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"ef2a8e15736bb902e7":{"pinClass":"","differentialPairClass":""},"ef2a8e15736bb902e8":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
 {"type":"ATTR","ticket":1076993,"id":"ef2a8e15736bb902e15"}||{"partitionId":"","groupID":0,"parentId":"ef2a8e15736bb902","layerId":3,"x":null,"y":null,"key":"Footprint","value":"b5a3c9dd4a50ccb9","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":15,"specialColor":null}|
-{"type":"ATTR","ticket":1076994,"id":"ef2a8e15736bb902e16"}||{"partitionId":"","groupID":0,"parentId":"ef2a8e15736bb902","layerId":3,"x":702.469,"y":-1255.992,"key":"Designator","value":"R8","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":16,"specialColor":null}|
+{"type":"ATTR","ticket":1076994,"id":"ef2a8e15736bb902e16"}||{"partitionId":"","groupID":0,"parentId":"ef2a8e15736bb902","layerId":3,"x":700,"y":-1325,"key":"Designator","value":"R8","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":16,"specialColor":null}|
 {"type":"ATTR","ticket":1076995,"id":"ef2a8e15736bb902e0"}||{"partitionId":"","groupID":0,"parentId":"ef2a8e15736bb902","layerId":3,"x":null,"y":null,"key":"Device","value":"e38391286c5d2403","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
 {"type":"PAD_NET","ticket":1076996,"id":"[\"PAD_NET\",\"de70dc99b5f9fd1f\",\"2\",\"e7\"]"}||{"partitionId":"","padNet":"ESP_3V3","padLen":null,"propagationDelay":null,"attrsMap":{}}|
-{"type":"PAD_NET","ticket":1076997,"id":"[\"PAD_NET\",\"de70dc99b5f9fd1f\",\"1\",\"e8\"]"}||{"partitionId":"","padNet":"LR_NRST","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":1076997,"id":"[\"PAD_NET\",\"de70dc99b5f9fd1f\",\"1\",\"e8\"]"}||{"partitionId":"","padNet":"ESP_LED","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"COMPONENT","ticket":1076998,"id":"de70dc99b5f9fd1f"}||{"partitionId":"","groupId":0,"layerId":1,"x":755,"y":-1165,"angle":0,"attrs":{"Reuse Block":"","Group ID":"","Channel ID":"$12I127","Unique ID":"gge352","DeviceName":"{\"name\":\"Res_0603\",\"source\":\"\",\"uuid\":\"e38391286c5d2403\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"de70dc99b5f9fd1fe7":{"pinClass":"","differentialPairClass":""},"de70dc99b5f9fd1fe8":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
 {"type":"ATTR","ticket":1077001,"id":"de70dc99b5f9fd1fe15"}||{"partitionId":"","groupID":0,"parentId":"de70dc99b5f9fd1f","layerId":3,"x":null,"y":null,"key":"Footprint","value":"b5a3c9dd4a50ccb9","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":15,"specialColor":null}|
 {"type":"ATTR","ticket":1077002,"id":"de70dc99b5f9fd1fe16"}||{"partitionId":"","groupID":0,"parentId":"de70dc99b5f9fd1f","layerId":3,"x":697.469,"y":-1130.992,"key":"Designator","value":"R9","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":16,"specialColor":null}|
@@ -5898,13 +6110,13 @@
 {"type":"ATTR","ticket":1082542,"id":"871c4e63c211d3ede0"}||{"partitionId":"","groupID":0,"parentId":"871c4e63c211d3ed","layerId":3,"x":null,"y":null,"key":"Device","value":"dae7b32ee56b1ea8","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
 {"type":"PAD_NET","ticket":1082543,"id":"[\"PAD_NET\",\"37fb5bf0a72f0904\",\"2\",\"e7\"]"}||{"partitionId":"","padNet":"PWR","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1082544,"id":"[\"PAD_NET\",\"37fb5bf0a72f0904\",\"1\",\"e8\"]"}||{"partitionId":"","padNet":"BAT_ADC","padLen":null,"propagationDelay":null,"attrsMap":{}}|
-{"type":"COMPONENT","ticket":1082545,"id":"37fb5bf0a72f0904"}||{"partitionId":"","groupId":0,"layerId":1,"x":743.662,"y":-731.7639,"angle":0,"attrs":{"Value":"27K","Reuse Block":"","Group ID":"","Channel ID":"$12I136","Unique ID":"gge355","DeviceName":"{\"name\":\"Res_0603\",\"source\":\"\",\"uuid\":\"e38391286c5d2403\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"37fb5bf0a72f0904e7":{"pinClass":"","differentialPairClass":""},"37fb5bf0a72f0904e8":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
+{"type":"COMPONENT","ticket":1082545,"id":"37fb5bf0a72f0904"}||{"partitionId":"","groupId":0,"layerId":1,"x":743.662,"y":-731.7639,"angle":0,"attrs":{"Value":"100K","Reuse Block":"","Group ID":"","Channel ID":"$12I136","Unique ID":"gge355","DeviceName":"{\"name\":\"Res_0603\",\"source\":\"\",\"uuid\":\"e38391286c5d2403\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"37fb5bf0a72f0904e7":{"pinClass":"","differentialPairClass":""},"37fb5bf0a72f0904e8":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
 {"type":"ATTR","ticket":1082548,"id":"37fb5bf0a72f0904e15"}||{"partitionId":"","groupID":0,"parentId":"37fb5bf0a72f0904","layerId":3,"x":null,"y":null,"key":"Footprint","value":"b5a3c9dd4a50ccb9","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":15,"specialColor":null}|
 {"type":"ATTR","ticket":1082549,"id":"37fb5bf0a72f0904e16"}||{"partitionId":"","groupID":0,"parentId":"37fb5bf0a72f0904","layerId":3,"x":685,"y":-805,"key":"Designator","value":"R11","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":16,"specialColor":null}|
 {"type":"ATTR","ticket":1082550,"id":"37fb5bf0a72f0904e0"}||{"partitionId":"","groupID":0,"parentId":"37fb5bf0a72f0904","layerId":3,"x":null,"y":null,"key":"Device","value":"e38391286c5d2403","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
 {"type":"PAD_NET","ticket":1082551,"id":"[\"PAD_NET\",\"659973609cdc14cf\",\"2\",\"e7\"]"}||{"partitionId":"","padNet":"BAT_ADC","padLen":null,"propagationDelay":null,"attrsMap":{}}|
 {"type":"PAD_NET","ticket":1082552,"id":"[\"PAD_NET\",\"659973609cdc14cf\",\"1\",\"e8\"]"}||{"partitionId":"","padNet":"GND","padLen":null,"propagationDelay":null,"attrsMap":{}}|
-{"type":"COMPONENT","ticket":1082553,"id":"659973609cdc14cf"}||{"partitionId":"","groupId":0,"layerId":1,"x":613.662,"y":-733.4139,"angle":0,"attrs":{"Value":"3K","Reuse Block":"","Group ID":"","Channel ID":"$12I137","Unique ID":"gge356","DeviceName":"{\"name\":\"Res_0603\",\"source\":\"\",\"uuid\":\"e38391286c5d2403\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"659973609cdc14cfe7":{"pinClass":"","differentialPairClass":""},"659973609cdc14cfe8":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
+{"type":"COMPONENT","ticket":1082553,"id":"659973609cdc14cf"}||{"partitionId":"","groupId":0,"layerId":1,"x":613.662,"y":-733.4139,"angle":0,"attrs":{"Reuse Block":"","Group ID":"","Channel ID":"$12I137","Unique ID":"gge356","DeviceName":"{\"name\":\"Res_0603\",\"source\":\"\",\"uuid\":\"e38391286c5d2403\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"659973609cdc14cfe7":{"pinClass":"","differentialPairClass":""},"659973609cdc14cfe8":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
 {"type":"ATTR","ticket":1082556,"id":"659973609cdc14cfe15"}||{"partitionId":"","groupID":0,"parentId":"659973609cdc14cf","layerId":3,"x":null,"y":null,"key":"Footprint","value":"b5a3c9dd4a50ccb9","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":15,"specialColor":null}|
 {"type":"ATTR","ticket":1082557,"id":"659973609cdc14cfe16"}||{"partitionId":"","groupID":0,"parentId":"659973609cdc14cf","layerId":3,"x":480,"y":-755,"key":"Designator","value":"R12","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":16,"specialColor":null}|
 {"type":"ATTR","ticket":1082558,"id":"659973609cdc14cfe0"}||{"partitionId":"","groupID":0,"parentId":"659973609cdc14cf","layerId":3,"x":null,"y":null,"key":"Device","value":"e38391286c5d2403","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
@@ -5919,4 +6131,451 @@
 {"type":"COMPONENT","ticket":1083026,"id":"ed0578ebcf010d50"}||{"partitionId":"","groupId":0,"layerId":1,"x":1455,"y":-235,"angle":90,"attrs":{"Value":"5.1K","Reuse Block":"","Group ID":"","Channel ID":"$12I142","Unique ID":"gge359","DeviceName":"{\"name\":\"Res_0603\",\"source\":\"\",\"uuid\":\"e38391286c5d2403\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"ed0578ebcf010d50e7":{"pinClass":"","differentialPairClass":""},"ed0578ebcf010d50e8":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
 {"type":"ATTR","ticket":1083029,"id":"ed0578ebcf010d50e15"}||{"partitionId":"","groupID":0,"parentId":"ed0578ebcf010d50","layerId":3,"x":null,"y":null,"key":"Footprint","value":"b5a3c9dd4a50ccb9","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":90,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":15,"specialColor":null}|
 {"type":"ATTR","ticket":1083030,"id":"ed0578ebcf010d50e16"}||{"partitionId":"","groupID":0,"parentId":"ed0578ebcf010d50","layerId":3,"x":1475,"y":-175,"key":"Designator","value":"R14","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":90,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":16,"specialColor":null}|
-{"type":"ATTR","ticket":1083031,"id":"ed0578ebcf010d50e0"}||{"partitionId":"","groupID":0,"parentId":"ed0578ebcf010d50","layerId":3,"x":null,"y":null,"key":"Device","value":"e38391286c5d2403","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":90,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}
+{"type":"ATTR","ticket":1083031,"id":"ed0578ebcf010d50e0"}||{"partitionId":"","groupID":0,"parentId":"ed0578ebcf010d50","layerId":3,"x":null,"y":null,"key":"Device","value":"e38391286c5d2403","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":90,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"NET","ticket":1083751,"id":"[\"NET\",\"$12N170\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
+{"type":"PAD_NET","ticket":1083758,"id":"[\"PAD_NET\",\"135e9b3335454641\",\"2\",\"e14\"]"}||{"partitionId":"","padNet":"GND","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":1083759,"id":"[\"PAD_NET\",\"135e9b3335454641\",\"1\",\"e15\"]"}||{"partitionId":"","padNet":"$12N170","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"COMPONENT","ticket":1083760,"id":"135e9b3335454641"}||{"partitionId":"","groupId":0,"layerId":1,"x":1065,"y":-640,"angle":180,"attrs":{"Reuse Block":"","Group ID":"","Channel ID":"$12I145","Unique ID":"gge346_1","DeviceName":"{\"name\":\"CAP_0603\",\"source\":\"\",\"uuid\":\"dae7b32ee56b1ea8\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"135e9b3335454641e14":{"pinClass":"","differentialPairClass":""},"135e9b3335454641e15":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
+{"type":"ATTR","ticket":1083763,"id":"135e9b3335454641e17"}||{"partitionId":"","groupID":0,"parentId":"135e9b3335454641","layerId":3,"x":null,"y":null,"key":"Footprint","value":"688c670bd80d354f","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":180,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":17,"specialColor":null}|
+{"type":"ATTR","ticket":1083764,"id":"135e9b3335454641e18"}||{"partitionId":"","groupID":0,"parentId":"135e9b3335454641","layerId":3,"x":920,"y":-670,"key":"Designator","value":"C23","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":360,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":18,"specialColor":null}|
+{"type":"ATTR","ticket":1083765,"id":"135e9b3335454641e0"}||{"partitionId":"","groupID":0,"parentId":"135e9b3335454641","layerId":3,"x":null,"y":null,"key":"Device","value":"dae7b32ee56b1ea8","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":180,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"LINE","ticket":1084009,"id":"c71ef08cf776809d"}|||
+{"type":"LINE","ticket":1084010,"id":"7aec8700109c3faf"}|||
+{"type":"TEARDROP","ticket":1084011,"id":"a474780de600f355"}|||
+{"type":"TEARDROP","ticket":1084012,"id":"b88e26e1379126d1"}|||
+{"type":"LINE","ticket":1084013,"id":"22dd29de7580e1d4"}|||
+{"type":"LINE","ticket":1084014,"id":"3c3c419c8d6dc5cb"}|||
+{"type":"TEARDROP","ticket":1084015,"id":"d0d8f2ed45e02388"}|||
+{"type":"TEARDROP","ticket":1084016,"id":"b2d3c37476287a5d"}|||
+{"type":"LINE","ticket":1084017,"id":"a373988384f7b07d"}|||
+{"type":"LINE","ticket":1084018,"id":"c4023d20ade77f6f"}|||
+{"type":"LINE","ticket":1084019,"id":"32d0220cc014e2b0"}|||
+{"type":"LINE","ticket":1084020,"id":"c8a8f39e49629f86"}|||
+{"type":"LINE","ticket":1084021,"id":"caf68f250165c5bf"}|||
+{"type":"LINE","ticket":1084022,"id":"b2b8a6cc103f1267"}|||
+{"type":"LINE","ticket":1084023,"id":"8482c5857c3d2570"}|||
+{"type":"TEARDROP","ticket":1084026,"id":"24ae84c432e27136"}|||
+{"type":"TEARDROP","ticket":1084027,"id":"3ac317a904fdbb35"}|||
+{"type":"LINE","ticket":1084028,"id":"2cf09fd511f72a75"}|||
+{"type":"LINE","ticket":1084029,"id":"62eafd7b88144b68"}|||
+{"type":"LINE","ticket":1084030,"id":"c62759b8361c7b95"}|||
+{"type":"LINE","ticket":1084031,"id":"b53389aa5f849dc4"}|||
+{"type":"TEARDROP","ticket":1084032,"id":"998e78213cb28cc9"}|||
+{"type":"LINE","ticket":1084038,"id":"fe349d783647aac3"}|||
+{"type":"LINE","ticket":1084039,"id":"17e6bd575740c21e"}|||
+{"type":"LINE","ticket":1084040,"id":"25860a81ceb012a2"}|||
+{"type":"LINE","ticket":1084041,"id":"87aaf3775c9eb8e9"}|||
+{"type":"LINE","ticket":1084042,"id":"aa4ded05a6e2fd7e"}|||
+{"type":"LINE","ticket":1084043,"id":"9267a79c32bb7d28"}|||
+{"type":"LINE","ticket":1084044,"id":"f74ba404eedbea4b"}|||
+{"type":"LINE","ticket":1084045,"id":"6658f5f2e06d2c70"}|||
+{"type":"LINE","ticket":1084046,"id":"e47c95df85eb79b9"}|||
+{"type":"TEARDROP","ticket":1084049,"id":"75ae1bfc9f6bf766"}|||
+{"type":"LINE","ticket":1084050,"id":"ec54aebe8cb63ea5"}|||
+{"type":"LINE","ticket":1084051,"id":"ad15c980ce8f484e"}|||
+{"type":"LINE","ticket":1084052,"id":"773d319ed9600f6d"}|||
+{"type":"TEARDROP","ticket":1084057,"id":"b3504efe06a28384"}|||
+{"type":"TEARDROP","ticket":1084058,"id":"d068e8fdfe604436"}|||
+{"type":"LINE","ticket":1084059,"id":"e53ad241cfe9cf19"}|||
+{"type":"LINE","ticket":1084060,"id":"09b05c113599a9b6"}|||
+{"type":"LINE","ticket":1084061,"id":"e57241e8a2bc21d4"}|||
+{"type":"LINE","ticket":1084062,"id":"163de47beb00b7f9"}|||
+{"type":"LINE","ticket":1084063,"id":"67d17a5d49448df1"}|||
+{"type":"LINE","ticket":1084064,"id":"5c46aec6497eca5a"}|||
+{"type":"LINE","ticket":1084065,"id":"248e509daf00471c"}|||
+{"type":"LINE","ticket":1084066,"id":"082fbd91d38fb3cc"}|||
+{"type":"LINE","ticket":1084067,"id":"4ddc3ae36ed3b594"}|||
+{"type":"LINE","ticket":1084068,"id":"4a43fb5dca3bacba"}|||
+{"type":"LINE","ticket":1084069,"id":"62d4023cbe95125c"}|||
+{"type":"LINE","ticket":1084070,"id":"6c8fa9c5d7c805a8"}|||
+{"type":"LINE","ticket":1084071,"id":"1d290cc1266a8084"}|||
+{"type":"TEARDROP","ticket":1084072,"id":"bc199a817b6b9e86"}|||
+{"type":"LINE","ticket":1084073,"id":"459b1a92d9c67d6c"}|||
+{"type":"LINE","ticket":1084074,"id":"ce30baf5a91ba84f"}|||
+{"type":"TEARDROP","ticket":1084075,"id":"7a4d9655f4a09585"}|||
+{"type":"TEARDROP","ticket":1084076,"id":"e1ea194b3cd19139"}|||
+{"type":"LINE","ticket":1084077,"id":"29fcbda0bd8e37f0"}|||
+{"type":"LINE","ticket":1084078,"id":"905e462482a99112"}|||
+{"type":"LINE","ticket":1084079,"id":"93daf733dab849eb"}|||
+{"type":"LINE","ticket":1084080,"id":"3d81549522f81ac1"}|||
+{"type":"LINE","ticket":1084081,"id":"5669007e80fe04c2"}|||
+{"type":"LINE","ticket":1084082,"id":"16bf7c9d033473fc"}|||
+{"type":"LINE","ticket":1084083,"id":"31d776226e7b5084"}|||
+{"type":"TEARDROP","ticket":1084084,"id":"12f82e5276925172"}|||
+{"type":"LINE","ticket":1084092,"id":"f855d42af6e15c98"}|||
+{"type":"LINE","ticket":1084093,"id":"5ac3c28bec754867"}|||
+{"type":"TEARDROP","ticket":1084098,"id":"3df576496703a992"}|||
+{"type":"TEARDROP","ticket":1084099,"id":"1e9e447cd676e542"}|||
+{"type":"LINE","ticket":1084107,"id":"640ded41c094aa90"}|||
+{"type":"LINE","ticket":1084108,"id":"9b37587475326ddc"}|||
+{"type":"TEARDROP","ticket":1084113,"id":"e64e9de3ef0db12a"}|||
+{"type":"TEARDROP","ticket":1084114,"id":"b4023869dcb443b6"}|||
+{"type":"LINE","ticket":1084123,"id":"fb40c573093f03db"}|||
+{"type":"LINE","ticket":1084124,"id":"1cd5ab3a4bb82a13"}|||
+{"type":"TEARDROP","ticket":1084129,"id":"fbdbc5d762aeef9e"}|||
+{"type":"TEARDROP","ticket":1084130,"id":"ec9bbe02789c1707"}|||
+{"type":"LINE","ticket":1084131,"id":"50c02d3e540dda81"}|||
+{"type":"LINE","ticket":1084132,"id":"36f1435e71ea8473"}|||
+{"type":"LINE","ticket":1084133,"id":"84865b8b5f2bc397"}|||
+{"type":"LINE","ticket":1084178,"id":"7666e64115c4fc14"}|||
+{"type":"LINE","ticket":1084179,"id":"856d80ef492755dc"}|||
+{"type":"LINE","ticket":1084180,"id":"bfb8834f1ec25dfb"}|||
+{"type":"LINE","ticket":1084181,"id":"25b637eddf5398e2"}|||
+{"type":"LINE","ticket":1084182,"id":"234c3641c902e057"}|||
+{"type":"LINE","ticket":1084183,"id":"ac88ad8e469dcb68"}|||
+{"type":"TEARDROP","ticket":1084184,"id":"c3091b79bff65ff8"}|||
+{"type":"LINE","ticket":1084185,"id":"a6bb6778d254c064"}|||
+{"type":"LINE","ticket":1084186,"id":"5a7fd7e5dd954a71"}|||
+{"type":"LINE","ticket":1084187,"id":"0b8efd218d768311"}|||
+{"type":"LINE","ticket":1084188,"id":"89cc200191011b58"}|||
+{"type":"LINE","ticket":1084189,"id":"3d201d0fe001e6ae"}|||
+{"type":"LINE","ticket":1084190,"id":"39710dec293acb1b"}|||
+{"type":"LINE","ticket":1084191,"id":"fb79db1ea431f5bd"}|||
+{"type":"LINE","ticket":1084192,"id":"3ad78050a56ba5e6"}|||
+{"type":"LINE","ticket":1084193,"id":"d63800f572c74772"}|||
+{"type":"LINE","ticket":1084194,"id":"06530d2fe553c279"}|||
+{"type":"LINE","ticket":1084195,"id":"0cef59e20e530339"}|||
+{"type":"TEARDROP","ticket":1084198,"id":"e59b246dcbf7341a"}|||
+{"type":"TEARDROP","ticket":1084199,"id":"315a844187a6e728"}|||
+{"type":"LINE","ticket":1084200,"id":"2cc18ffa13c8ad14"}|||
+{"type":"LINE","ticket":1084201,"id":"27b373def3736a6c"}|||
+{"type":"LINE","ticket":1084202,"id":"74a05555de43c6f5"}|||
+{"type":"LINE","ticket":1084203,"id":"9f21e427ac6893a5"}|||
+{"type":"TEARDROP","ticket":1084204,"id":"c2b40ca42822b0ca"}|||
+{"type":"TEARDROP","ticket":1084205,"id":"b95a2a4e155e909c"}|||
+{"type":"LINE","ticket":1084206,"id":"6ce3c6c584d46380"}|||
+{"type":"LINE","ticket":1084207,"id":"d6f3d13a2df47db0"}|||
+{"type":"LINE","ticket":1084208,"id":"6a609e8157a704ea"}|||
+{"type":"TEARDROP","ticket":1084214,"id":"0880c76b4f4e9b8a"}|||
+{"type":"TEARDROP","ticket":1084215,"id":"3c2213570160bb9a"}|||
+{"type":"LINE","ticket":1084216,"id":"c10dbf49cc027e0a"}|||
+{"type":"LINE","ticket":1084217,"id":"f84d3d8c8d419f46"}|||
+{"type":"LINE","ticket":1084218,"id":"4bcdc63e164d56e6"}|||
+{"type":"LINE","ticket":1084219,"id":"e26bcb59aa546438"}|||
+{"type":"TEARDROP","ticket":1084220,"id":"665a29c12cfb36b5"}|||
+{"type":"LINE","ticket":1084221,"id":"bb08d3c31dbf5415"}|||
+{"type":"LINE","ticket":1084222,"id":"69b9b4d915e332c3"}|||
+{"type":"LINE","ticket":1084223,"id":"29a6e2756eaeada2"}|||
+{"type":"TEARDROP","ticket":1084228,"id":"5fdbbe79259222e4"}|||
+{"type":"LINE","ticket":1084230,"id":"1b01048d59ad6ec8"}|||
+{"type":"LINE","ticket":1084231,"id":"beffde991cc593f4"}|||
+{"type":"LINE","ticket":1084232,"id":"d84a0cca3f1f34d7"}|||
+{"type":"LINE","ticket":1084233,"id":"c6b24b07511f4e34"}|||
+{"type":"LINE","ticket":1084234,"id":"5db59cc356fd9fbd"}|||
+{"type":"LINE","ticket":1084235,"id":"329d3fd1437daa88"}|||
+{"type":"LINE","ticket":1084238,"id":"6104c6b8a991bf2e"}|||
+{"type":"LINE","ticket":1084241,"id":"0196547611462948"}|||
+{"type":"TEARDROP","ticket":1084245,"id":"01bbfb5e3b8f14d8"}|||
+{"type":"LINE","ticket":1084254,"id":"0523bd205cb2aef7"}|||
+{"type":"LINE","ticket":1084255,"id":"f7d9c0f65a80e489"}|||
+{"type":"LINE","ticket":1084256,"id":"eb16ec1c402b75f7"}|||
+{"type":"LINE","ticket":1084257,"id":"f0e65d344233ed3e"}|||
+{"type":"LINE","ticket":1084258,"id":"d59aa1bb6ea9d11a"}|||
+{"type":"LINE","ticket":1084259,"id":"4eabc18c4d6471c8"}|||
+{"type":"LINE","ticket":1084260,"id":"d87a159add1294a4"}|||
+{"type":"LINE","ticket":1084261,"id":"af40a08e68d67d6e"}|||
+{"type":"LINE","ticket":1084262,"id":"7d7b7b81be228a18"}|||
+{"type":"LINE","ticket":1084263,"id":"ea07d40082d034c8"}|||
+{"type":"LINE","ticket":1084264,"id":"cebf22a6a8db0a26"}|||
+{"type":"LINE","ticket":1084265,"id":"8fb62e226eba221d"}|||
+{"type":"TEARDROP","ticket":1084266,"id":"78ff881cd4c25175"}|||
+{"type":"LINE","ticket":1084267,"id":"919da9041a483435"}|||
+{"type":"LINE","ticket":1084268,"id":"1635551e2a5d5fe2"}|||
+{"type":"TEARDROP","ticket":1084269,"id":"b068eb53fc90ebcb"}|||
+{"type":"LINE","ticket":1084338,"id":"114fec51d81fef58"}|||
+{"type":"LINE","ticket":1084339,"id":"a7297462214f1dda"}|||
+{"type":"LINE","ticket":1084340,"id":"56abc647ea4b001c"}|||
+{"type":"LINE","ticket":1084341,"id":"c22bac5a3fa615f5"}|||
+{"type":"LINE","ticket":1084342,"id":"44a0093dc6523b48"}|||
+{"type":"LINE","ticket":1084343,"id":"2ddb623f94613468"}|||
+{"type":"LINE","ticket":1084344,"id":"3d07d2a376d2e78a"}|||
+{"type":"LINE","ticket":1084345,"id":"6d33bca5d810cadd"}|||
+{"type":"LINE","ticket":1084346,"id":"aaa9f2141b8ac269"}|||
+{"type":"LINE","ticket":1084347,"id":"df3d1a5f36325559"}|||
+{"type":"LINE","ticket":1084348,"id":"910a9fa69e91b0f5"}|||
+{"type":"LINE","ticket":1084349,"id":"841dd4737f6b8e07"}|||
+{"type":"LINE","ticket":1084350,"id":"834e89746bebd358"}|||
+{"type":"LINE","ticket":1084351,"id":"281e6d7c15e0d0be"}|||
+{"type":"TEARDROP","ticket":1084352,"id":"f42bf08a4ecc7132"}|||
+{"type":"LINE","ticket":1084353,"id":"1d15e8dbcdc651e1"}|||
+{"type":"LINE","ticket":1084354,"id":"a706341dd407b480"}|||
+{"type":"LINE","ticket":1084355,"id":"cdded1e0a1742741"}|||
+{"type":"LINE","ticket":1084356,"id":"2957295c37c95cc7"}|||
+{"type":"LINE","ticket":1084357,"id":"45be79027b48e3b6"}|||
+{"type":"LINE","ticket":1084358,"id":"05017575318cc2d2"}|||
+{"type":"LINE","ticket":1084359,"id":"b76593adad2deca4"}|||
+{"type":"LINE","ticket":1084360,"id":"9a47dfbb2b0f8c53"}|||
+{"type":"LINE","ticket":1084361,"id":"58f054801a4388a3"}|||
+{"type":"LINE","ticket":1084362,"id":"25ac89780d7a8685"}|||
+{"type":"LINE","ticket":1084365,"id":"52e41b81a2c0e431"}|||
+{"type":"TEARDROP","ticket":1084368,"id":"aa70a3da553cf13f"}|||
+{"type":"TEARDROP","ticket":1084369,"id":"c511ab5c720f62a9"}|||
+{"type":"LINE","ticket":1084370,"id":"6bfedd93ed7c64c0"}|||
+{"type":"LINE","ticket":1084371,"id":"2e59ae52f3698a24"}|||
+{"type":"LINE","ticket":1084372,"id":"c215bb4e3217d827"}|||
+{"type":"LINE","ticket":1084373,"id":"2efe5455d6c8b52e"}|||
+{"type":"LINE","ticket":1084374,"id":"eac59d984efe6aaa"}|||
+{"type":"LINE","ticket":1084375,"id":"0aad872f6a6c86de"}|||
+{"type":"LINE","ticket":1084376,"id":"6b46e799dc9c752b"}|||
+{"type":"LINE","ticket":1084377,"id":"ecbfdf737c338360"}|||
+{"type":"LINE","ticket":1084378,"id":"41ab5b0245aa84ba"}|||
+{"type":"LINE","ticket":1084379,"id":"7b18c5c9a64a74c6"}|||
+{"type":"LINE","ticket":1084380,"id":"784bb552754698b5"}|||
+{"type":"LINE","ticket":1084381,"id":"682f6e04f6720347"}|||
+{"type":"TEARDROP","ticket":1084382,"id":"6b80dcdc68044bb0"}|||
+{"type":"LINE","ticket":1084383,"id":"5ab27e4936e1a591"}|||
+{"type":"LINE","ticket":1084384,"id":"ffa6882636cb4796"}|||
+{"type":"LINE","ticket":1084385,"id":"9bb20cd937780913"}|||
+{"type":"LINE","ticket":1084386,"id":"7a3a48a3a693d45c"}|||
+{"type":"LINE","ticket":1084387,"id":"56031b24911b9ab7"}|||
+{"type":"LINE","ticket":1084388,"id":"10b391a2f3f2d262"}|||
+{"type":"LINE","ticket":1084389,"id":"2427302d0e7a9f10"}|||
+{"type":"TEARDROP","ticket":1084392,"id":"734e5026d64ac291"}|||
+{"type":"TEARDROP","ticket":1084393,"id":"7f5d3cc4f19ae287"}|||
+{"type":"LINE","ticket":1084394,"id":"0055b0e9e785714d"}|||
+{"type":"LINE","ticket":1084395,"id":"1635dbda8afd0895"}|||
+{"type":"LINE","ticket":1084396,"id":"0fd2052cf0a770d8"}|||
+{"type":"LINE","ticket":1084397,"id":"90277f4dc8f042d0"}|||
+{"type":"LINE","ticket":1084398,"id":"2039c9145f654daa"}|||
+{"type":"LINE","ticket":1084399,"id":"919d5599c5d7c824"}|||
+{"type":"LINE","ticket":1084400,"id":"49a82f7cd45cd1b8"}|||
+{"type":"TEARDROP","ticket":1084401,"id":"279b7e40bab08c3f"}|||
+{"type":"TEARDROP","ticket":1084402,"id":"c55a256bfb0a985c"}|||
+{"type":"LINE","ticket":1084403,"id":"718947c3ef643581"}|||
+{"type":"LINE","ticket":1084404,"id":"09a9da3e37145d55"}|||
+{"type":"LINE","ticket":1084405,"id":"39c6d36b63a5af46"}|||
+{"type":"LINE","ticket":1084406,"id":"1d9c702b30782885"}|||
+{"type":"LINE","ticket":1084407,"id":"b56e1ad6d025e140"}|||
+{"type":"LINE","ticket":1084408,"id":"d668dbe41339a523"}|||
+{"type":"LINE","ticket":1084409,"id":"7451eda250d54a82"}|||
+{"type":"LINE","ticket":1084410,"id":"d6be69e0401324fc"}|||
+{"type":"LINE","ticket":1084413,"id":"492d6532dc96b2bf"}|||
+{"type":"LINE","ticket":1084414,"id":"f835aba85889325f"}|||
+{"type":"LINE","ticket":1084415,"id":"642d95c5410d9c1a"}|||
+{"type":"LINE","ticket":1084416,"id":"fa88e56d464ad155"}|||
+{"type":"LINE","ticket":1084417,"id":"2d83ad03628cd758"}|||
+{"type":"LINE","ticket":1084418,"id":"5c2b6e8e1c7f02aa"}|||
+{"type":"LINE","ticket":1084419,"id":"91256fdfb54b3802"}|||
+{"type":"TEARDROP","ticket":1084420,"id":"4bd422e5f2c4f122"}|||
+{"type":"LINE","ticket":1084421,"id":"836fc8ba5d3edb1d"}|||
+{"type":"LINE","ticket":1084422,"id":"467622e638927076"}|||
+{"type":"LINE","ticket":1084423,"id":"2f60b12d29da3e6c"}|||
+{"type":"LINE","ticket":1084424,"id":"54292fcfc477643f"}|||
+{"type":"LINE","ticket":1084425,"id":"4e16efc4fb6faff3"}|||
+{"type":"LINE","ticket":1084426,"id":"87c9a25bdf4d856d"}|||
+{"type":"TEARDROP","ticket":1084427,"id":"a91b83c3be6919c4"}|||
+{"type":"LINE","ticket":1084428,"id":"da0276f8c1c1582f"}|||
+{"type":"LINE","ticket":1084429,"id":"d34e8012c77c6bbf"}|||
+{"type":"LINE","ticket":1084435,"id":"f35a57948871170f"}|||
+{"type":"LINE","ticket":1084436,"id":"f631637ee5813031"}|||
+{"type":"LINE","ticket":1084437,"id":"244142f80c0ccb44"}|||
+{"type":"TEARDROP","ticket":1084441,"id":"bb9bb343ca4d8c6c"}|||
+{"type":"LINE","ticket":1084442,"id":"70d3fbdf38d77049"}|||
+{"type":"LINE","ticket":1084443,"id":"8544c9a108016adc"}|||
+{"type":"TEARDROP","ticket":1084448,"id":"c52e947eb799bca6"}|||
+{"type":"LINE","ticket":1084449,"id":"aa0dba4fa6ce21f8"}|||
+{"type":"LINE","ticket":1084450,"id":"0875b5f5d805b891"}|||
+{"type":"LINE","ticket":1084451,"id":"1f22d548b8541c94"}|||
+{"type":"LINE","ticket":1084452,"id":"2ace85ef27316525"}|||
+{"type":"TEARDROP","ticket":1084460,"id":"fb4e4843c1353296"}|||
+{"type":"LINE","ticket":1084461,"id":"6048bfb7e366fdeb"}|||
+{"type":"LINE","ticket":1084462,"id":"8c015d444b643148"}|||
+{"type":"LINE","ticket":1084463,"id":"5820ce671eefb080"}|||
+{"type":"TEARDROP","ticket":1084468,"id":"9ba4a5dabdf6a94a"}|||
+{"type":"LINE","ticket":1084469,"id":"a1883ac8a32aac77"}|||
+{"type":"LINE","ticket":1084470,"id":"19b12cd1122855fb"}|||
+{"type":"LINE","ticket":1084471,"id":"aa6f4f649643d684"}|||
+{"type":"TEARDROP","ticket":1084475,"id":"27fbf946fbcac070"}|||
+{"type":"LINE","ticket":1084476,"id":"f4787c7581864191"}|||
+{"type":"LINE","ticket":1084477,"id":"11b019d0010c2462"}|||
+{"type":"LINE","ticket":1084478,"id":"4f46a4b58e8ce2fa"}|||
+{"type":"TEARDROP","ticket":1084483,"id":"75a7c1e5735589f9"}|||
+{"type":"LINE","ticket":1084484,"id":"a03679e501823a6b"}|||
+{"type":"LINE","ticket":1084485,"id":"b74e41e5a41c5c93"}|||
+{"type":"LINE","ticket":1084486,"id":"ae29d510783425e8"}|||
+{"type":"TEARDROP","ticket":1084491,"id":"d7488d319269cdfb"}|||
+{"type":"LINE","ticket":1084492,"id":"1f779e4f7745006f"}|||
+{"type":"LINE","ticket":1084493,"id":"4658b309e8fa2351"}|||
+{"type":"LINE","ticket":1084494,"id":"56255d23201d7c81"}|||
+{"type":"TEARDROP","ticket":1084498,"id":"802c47b83045101b"}|||
+{"type":"LINE","ticket":1084499,"id":"d97bcfa50b4e46c9"}|||
+{"type":"LINE","ticket":1084500,"id":"358d6813b8c1078f"}|||
+{"type":"LINE","ticket":1084501,"id":"34382682090bb137"}|||
+{"type":"LINE","ticket":1084505,"id":"fdef3b1eea32b51c"}|||
+{"type":"LINE","ticket":1084506,"id":"5a47e376a593f14c"}|||
+{"type":"LINE","ticket":1084510,"id":"445c1c9c02581380"}|||
+{"type":"TEARDROP","ticket":1084514,"id":"e97e1ae6091da091"}|||
+{"type":"LINE","ticket":1084515,"id":"0f481357924e1c53"}|||
+{"type":"LINE","ticket":1084516,"id":"9017bfa0f4c5ab94"}|||
+{"type":"LINE","ticket":1084517,"id":"9e96ddff5b42640a"}|||
+{"type":"TEARDROP","ticket":1084523,"id":"e2fb8a51ec639905"}|||
+{"type":"TEARDROP","ticket":1084524,"id":"4f93d131e26fef57"}|||
+{"type":"LINE","ticket":1084525,"id":"075d934af5a6df56"}|||
+{"type":"LINE","ticket":1084526,"id":"0cce8bfe20773716"}|||
+{"type":"LINE","ticket":1084527,"id":"f108c5cf2d609091"}|||
+{"type":"LINE","ticket":1084531,"id":"9d32117e6430ebdc"}|||
+{"type":"LINE","ticket":1084532,"id":"0d57ca9d40a631c1"}|||
+{"type":"LINE","ticket":1084536,"id":"64d73a3bcba36d7d"}|||
+{"type":"LINE","ticket":1084537,"id":"d4cee1049c27d1df"}|||
+{"type":"TEARDROP","ticket":1084541,"id":"395b902efc369494"}|||
+{"type":"LINE","ticket":1084548,"id":"200444ae52fd0967"}|||
+{"type":"LINE","ticket":1084549,"id":"547c4ff69450d376"}|||
+{"type":"LINE","ticket":1084550,"id":"7de09301ab0c3007"}|||
+{"type":"TEARDROP","ticket":1084555,"id":"cf639b9f38eed47c"}|||
+{"type":"LINE","ticket":1084556,"id":"4bcf8906c681904e"}|||
+{"type":"LINE","ticket":1084557,"id":"8b1e0122ba781dfc"}|||
+{"type":"LINE","ticket":1084558,"id":"d62ff66780355f41"}|||
+{"type":"LINE","ticket":1084559,"id":"ac336d98115f7b02"}|||
+{"type":"LINE","ticket":1084560,"id":"a74803a6827649ac"}|||
+{"type":"LINE","ticket":1084561,"id":"b0466e1f453ad625"}|||
+{"type":"TEARDROP","ticket":1084562,"id":"05aeca0d5428472d"}|||
+{"type":"TEARDROP","ticket":1084563,"id":"6ce0b01caf85b1c3"}|||
+{"type":"LINE","ticket":1084564,"id":"647e697933eb362c"}|||
+{"type":"LINE","ticket":1084565,"id":"170b5693d616ff3d"}|||
+{"type":"LINE","ticket":1084566,"id":"280f01d2c5bd3239"}|||
+{"type":"TEARDROP","ticket":1084571,"id":"8bcb794a149afdfb"}|||
+{"type":"LINE","ticket":1084572,"id":"105ce3044fcb14e7"}|||
+{"type":"LINE","ticket":1084573,"id":"7214a010065d036a"}|||
+{"type":"TEARDROP","ticket":1084578,"id":"622be6a3649d28f7"}|||
+{"type":"LINE","ticket":1084579,"id":"cc74d255b3db438e"}|||
+{"type":"LINE","ticket":1084580,"id":"fc7f2d00fa0f18f6"}|||
+{"type":"LINE","ticket":1084581,"id":"e3876d4161ece35a"}|||
+{"type":"TEARDROP","ticket":1084586,"id":"30656f22ee8f465b"}|||
+{"type":"LINE","ticket":1084587,"id":"5582355217a0f6d8"}|||
+{"type":"LINE","ticket":1084588,"id":"929ab204f07d7f8c"}|||
+{"type":"LINE","ticket":1084591,"id":"f0c72ecfb6f577b2"}|||
+{"type":"TEARDROP","ticket":1084595,"id":"6475f52efa5c8ee4"}|||
+{"type":"LINE","ticket":1084596,"id":"3c0302ed73a61db1"}|||
+{"type":"LINE","ticket":1084597,"id":"1db5c9b93e5c81c8"}|||
+{"type":"LINE","ticket":1084598,"id":"7ff212e6987235dc"}|||
+{"type":"TEARDROP","ticket":1084602,"id":"753e926dadf38f59"}|||
+{"type":"LINE","ticket":1084603,"id":"e80757933ed4c980"}|||
+{"type":"LINE","ticket":1084604,"id":"fdeff36726014c85"}|||
+{"type":"LINE","ticket":1084605,"id":"c1df70c90851b8cb"}|||
+{"type":"TEARDROP","ticket":1084610,"id":"ec0e63b6ee6f74d3"}|||
+{"type":"LINE","ticket":1084611,"id":"63c6a5d44b6846dc"}|||
+{"type":"LINE","ticket":1084612,"id":"44c3fbab685a0a30"}|||
+{"type":"LINE","ticket":1084613,"id":"b0a686f405544085"}|||
+{"type":"TEARDROP","ticket":1084619,"id":"6a4d3bae2ee61828"}|||
+{"type":"TEARDROP","ticket":1084620,"id":"bb1c959fc4ab599d"}|||
+{"type":"LINE","ticket":1084621,"id":"34c5289a3c4ca4ed"}|||
+{"type":"LINE","ticket":1084622,"id":"af78ba81526f3823"}|||
+{"type":"TEARDROP","ticket":1084627,"id":"291bddf550355a75"}|||
+{"type":"LINE","ticket":1084628,"id":"d72fd9b213684212"}|||
+{"type":"LINE","ticket":1084629,"id":"2269be3c3897d9d5"}|||
+{"type":"LINE","ticket":1084630,"id":"49b3f19264ecd976"}|||
+{"type":"TEARDROP","ticket":1084635,"id":"1a5ff75b75cc8dd0"}|||
+{"type":"LINE","ticket":1084636,"id":"add032919851a433"}|||
+{"type":"LINE","ticket":1084637,"id":"a9b838e31808c50a"}|||
+{"type":"LINE","ticket":1084638,"id":"d7aeaf70b53807fc"}|||
+{"type":"LINE","ticket":1084642,"id":"cc5815bfd14abca4"}|||
+{"type":"LINE","ticket":1084643,"id":"e71edbf113a1eebd"}|||
+{"type":"LINE","ticket":1084644,"id":"842bffdb39cab483"}|||
+{"type":"TEARDROP","ticket":1084649,"id":"b5798c107c220ade"}|||
+{"type":"LINE","ticket":1084651,"id":"83bf798eccc12554"}|||
+{"type":"LINE","ticket":1084652,"id":"b7f3e38f2a06517c"}|||
+{"type":"LINE","ticket":1084653,"id":"b645409f7686a8e3"}|||
+{"type":"LINE","ticket":1084659,"id":"75a90e481aa6e662"}|||
+{"type":"LINE","ticket":1084660,"id":"88626b1619a6e6e5"}|||
+{"type":"LINE","ticket":1084661,"id":"1f6094be5a67757d"}|||
+{"type":"LINE","ticket":1084662,"id":"d262f39bbdc611de"}|||
+{"type":"LINE","ticket":1084663,"id":"718466076b42ba02"}|||
+{"type":"LINE","ticket":1084664,"id":"325052acf9aca4d6"}|||
+{"type":"LINE","ticket":1084665,"id":"3b228808da139474"}|||
+{"type":"LINE","ticket":1084666,"id":"03c94494f135a037"}|||
+{"type":"LINE","ticket":1084667,"id":"2e1854309932c783"}|||
+{"type":"LINE","ticket":1084668,"id":"9e54553f4ad3e6a4"}|||
+{"type":"LINE","ticket":1084669,"id":"8f9f39a408d38f2f"}|||
+{"type":"LINE","ticket":1084670,"id":"54eb4e16cdb7d0fc"}|||
+{"type":"LINE","ticket":1084671,"id":"9b5272ca0dcd3d66"}|||
+{"type":"LINE","ticket":1084672,"id":"9ab02998f414f808"}|||
+{"type":"LINE","ticket":1084673,"id":"b2c012848378d109"}|||
+{"type":"LINE","ticket":1084674,"id":"65803e26b80d99d1"}|||
+{"type":"LINE","ticket":1084675,"id":"9ad6b7580c4902fb"}|||
+{"type":"TEARDROP","ticket":1084677,"id":"fa7f01e50ef27565"}|||
+{"type":"LINE","ticket":1084679,"id":"1af1f3117ce9b025"}|||
+{"type":"LINE","ticket":1084680,"id":"9d1215e1932bdc2b"}|||
+{"type":"TEARDROP","ticket":1084681,"id":"e0e7e35e35d05356"}|||
+{"type":"LINE","ticket":1084682,"id":"34234c39ae8ecab8"}|||
+{"type":"LINE","ticket":1084683,"id":"a6dc67f7191e0e70"}|||
+{"type":"TEARDROP","ticket":1084684,"id":"2e11a5016eee3817"}|||
+{"type":"LINE","ticket":1084685,"id":"c9c931fad4104e93"}|||
+{"type":"LINE","ticket":1084686,"id":"9dccd8e43ba9e098"}|||
+{"type":"TEARDROP","ticket":1084687,"id":"338833b5ffd4484e"}|||
+{"type":"LINE","ticket":1084689,"id":"4c90dacc1e86dff6"}|||
+{"type":"LINE","ticket":1084690,"id":"d2d811964957853a"}|||
+{"type":"TEARDROP","ticket":1084691,"id":"8f5581ebcc07f71b"}|||
+{"type":"LINE","ticket":1084692,"id":"4a09b096dc381034"}|||
+{"type":"LINE","ticket":1084693,"id":"c12d48539357d5fd"}|||
+{"type":"TEARDROP","ticket":1084697,"id":"feed937d07ad8bd2"}|||
+{"type":"LINE","ticket":1084698,"id":"4b3d634aca532b89"}|||
+{"type":"LINE","ticket":1084699,"id":"88240ec237cde5ad"}|||
+{"type":"TEARDROP","ticket":1084703,"id":"962d6b42d2593421"}|||
+{"type":"LINE","ticket":1084706,"id":"b3ee7910dc2ac082"}|||
+{"type":"LINE","ticket":1084707,"id":"bda54471b776693f"}|||
+{"type":"LINE","ticket":1084708,"id":"55bce0b61ea45b82"}|||
+{"type":"LINE","ticket":1084712,"id":"609c1fcc41be9ec2"}|||
+{"type":"LINE","ticket":1084713,"id":"05849d60ad4f4709"}|||
+{"type":"TEARDROP","ticket":1084717,"id":"e03d26dc82c72268"}|||
+{"type":"LINE","ticket":1084718,"id":"ef796ef73717df57"}|||
+{"type":"LINE","ticket":1084719,"id":"f00d9670d1cc331c"}|||
+{"type":"LINE","ticket":1084720,"id":"8210e31f11017ad2"}|||
+{"type":"TEARDROP","ticket":1084725,"id":"08d91585b928a230"}|||
+{"type":"LINE","ticket":1084789,"id":"a05ea0d305f19157"}|||
+{"type":"LINE","ticket":1084790,"id":"5e1258932b28a935"}|||
+{"type":"LINE","ticket":1084791,"id":"c82d3d2053e99097"}|||
+{"type":"LINE","ticket":1084792,"id":"b3f15760f5f8e9dc"}|||
+{"type":"LINE","ticket":1084793,"id":"12742e109b2abee7"}|||
+{"type":"LINE","ticket":1084794,"id":"298a63aebd0a9723"}|||
+{"type":"LINE","ticket":1084795,"id":"28200f400d8540af"}|||
+{"type":"LINE","ticket":1084796,"id":"1f8c104d3cfc1535"}|||
+{"type":"TEARDROP","ticket":1084797,"id":"d154f9714c9da4fa"}|||
+{"type":"LINE","ticket":1084798,"id":"a6ac9b90a36a7467"}|||
+{"type":"LINE","ticket":1084799,"id":"26a7a6d6c99c0a8c"}|||
+{"type":"TEARDROP","ticket":1084800,"id":"c53a036941c99cf8"}|||
+{"type":"LINE","ticket":1084801,"id":"eb1f1d3f24803b6c"}|||
+{"type":"TEARDROP","ticket":1084805,"id":"dccb5a056927c3d2"}|||
+{"type":"LINE","ticket":1084806,"id":"517165f908fcfaca"}|||
+{"type":"LINE","ticket":1084807,"id":"a641b300dddf27b0"}|||
+{"type":"LINE","ticket":1084808,"id":"d25b77e1a1d488e0"}|||
+{"type":"LINE","ticket":1084812,"id":"7613c363ba439a68"}|||
+{"type":"LINE","ticket":1084813,"id":"c82c0758a156471a"}|||
+{"type":"LINE","ticket":1084814,"id":"fb17faa0dd2c6a2f"}|||
+{"type":"LINE","ticket":1084817,"id":"3d62f019638bb3b5"}|||
+{"type":"TEARDROP","ticket":1084821,"id":"dd95b22891e24179"}|||
+{"type":"LINE","ticket":1084822,"id":"f40f6b4623d0d278"}|||
+{"type":"LINE","ticket":1084823,"id":"7d924169981cdeef"}|||
+{"type":"LINE","ticket":1084824,"id":"dd128bbfda5b8af3"}|||
+{"type":"LINE","ticket":1084828,"id":"d871493b06078362"}|||
+{"type":"LINE","ticket":1084829,"id":"d85fa88c4264ab61"}|||
+{"type":"LINE","ticket":1084833,"id":"2fc6a15004250e3d"}|||
+{"type":"LINE","ticket":1084836,"id":"445fadd9d4e8c777"}|||
+{"type":"LINE","ticket":1084837,"id":"795f7ab55d4bf020"}|||
+{"type":"LINE","ticket":1084841,"id":"d77b9bd792bac02b"}|||
+{"type":"LINE","ticket":1084842,"id":"4fec4e57d60cd914"}|||
+{"type":"LINE","ticket":1084843,"id":"0bcd956df6c2285a"}|||
+{"type":"TEARDROP","ticket":1084847,"id":"de81c84c914a6261"}|||
+{"type":"LINE","ticket":1084848,"id":"c7167ea3ce419258"}|||
+{"type":"LINE","ticket":1084849,"id":"12d90d753b218ae2"}|||
+{"type":"TEARDROP","ticket":1084854,"id":"54816b8bf8dc88ef"}|||
+{"type":"LINE","ticket":1084855,"id":"d2ff5f3cbdc519fb"}|||
+{"type":"LINE","ticket":1084856,"id":"c671abf8e9a5fdc8"}|||
+{"type":"LINE","ticket":1084857,"id":"85e1a5134a65aa3d"}|||
+{"type":"NET","ticket":1095986,"id":"[\"NET\",\"$1N3\"]"}|||
+{"type":"NET","ticket":1095987,"id":"[\"NET\",\"$1N33\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
+{"type":"NET","ticket":1095988,"id":"[\"NET\",\"$1N125\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
+{"type":"PAD_NET","ticket":1095997,"id":"[\"PAD_NET\",\"389f08cfbd0484b7\",\"2\",\"e7\"]"}||{"partitionId":"","padNet":"$1N125","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":1095998,"id":"[\"PAD_NET\",\"389f08cfbd0484b7\",\"1\",\"e8\"]"}||{"partitionId":"","padNet":"3V3_SWITCH","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"COMPONENT","ticket":1095999,"id":"389f08cfbd0484b7"}||{"partitionId":"","groupId":0,"layerId":1,"x":2370.68,"y":-2690,"angle":180,"attrs":{"Value":"470","Reuse Block":"","Group ID":"","Channel ID":"$1I91","Unique ID":"gge323_1","DeviceName":"{\"name\":\"Res_0603\",\"source\":\"\",\"uuid\":\"e38391286c5d2403\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"389f08cfbd0484b7e7":{"pinClass":"","differentialPairClass":""},"389f08cfbd0484b7e8":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
+{"type":"ATTR","ticket":1096002,"id":"389f08cfbd0484b7e15"}||{"partitionId":"","groupID":0,"parentId":"389f08cfbd0484b7","layerId":3,"x":null,"y":null,"key":"Footprint","value":"b5a3c9dd4a50ccb9","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":180,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":15,"specialColor":null}|
+{"type":"ATTR","ticket":1096003,"id":"389f08cfbd0484b7e16"}||{"partitionId":"","groupID":0,"parentId":"389f08cfbd0484b7","layerId":3,"x":2435,"y":-2715,"key":"Designator","value":"R18","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":360,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":16,"specialColor":null}|
+{"type":"ATTR","ticket":1096004,"id":"389f08cfbd0484b7e0"}||{"partitionId":"","groupID":0,"parentId":"389f08cfbd0484b7","layerId":3,"x":null,"y":null,"key":"Device","value":"e38391286c5d2403","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":180,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"PAD_NET","ticket":1096005,"id":"[\"PAD_NET\",\"ed719132260f1477\",\"1\",\"e1\"]"}||{"partitionId":"","padNet":"$1N33","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"PAD_NET","ticket":1096006,"id":"[\"PAD_NET\",\"ed719132260f1477\",\"2\",\"e2\"]"}||{"partitionId":"","padNet":"$1N125","padLen":null,"propagationDelay":null,"attrsMap":{}}|
+{"type":"COMPONENT","ticket":1096007,"id":"ed719132260f1477"}||{"partitionId":"","groupId":0,"layerId":1,"x":2250,"y":-2690,"angle":0,"attrs":{"Reuse Block":"","Group ID":"","Channel ID":"$1I89","Unique ID":"gge360","Supplier Part":"","JLCPCB Part Class":"","DeviceName":"{\"name\":\"LED_0603-R\",\"source\":\"\",\"uuid\":\"5a5ee99ba4819427\"}"},"locked":false,"zIndex":-1,"specialColor":null,"pinSwap":false,"pinSwapInfo":{"ed719132260f1477e1":{"pinClass":"","differentialPairClass":""},"ed719132260f1477e2":{"pinClass":"","differentialPairClass":""}},"footprintPrimitives":true}|
+{"type":"ATTR","ticket":1096010,"id":"ed719132260f1477ee26"}||{"partitionId":"","groupID":0,"parentId":"ed719132260f1477","layerId":3,"x":2095,"y":-2715,"key":"Designator","value":"WIFI","keyVisible":false,"valueVisible":true,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":360,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"ATTR","ticket":1096011,"id":"ed719132260f1477e26"}||{"partitionId":"","groupID":0,"parentId":"ed719132260f1477","layerId":3,"x":null,"y":null,"key":"Device","value":"5a5ee99ba4819427","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":360,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"RULE_SELECTOR","ticket":1096098,"id":"[\"RULE_SELECTOR\",[\"NET\",\"SW_RST\"]]"}|||
+{"type":"RULE_SELECTOR","ticket":1096100,"id":"[\"RULE_SELECTOR\",[\"NET\",\"LED_WIFI\"]]"}|||
+{"type":"ATTR","ticket":1096148,"id":"ed719132260f1477e0"}||{"partitionId":"","groupID":0,"parentId":"ed719132260f1477","layerId":3,"x":null,"y":null,"key":"Footprint","value":"1eeacfb60d56e509","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":45,"strokeWidth":6,"bold":0,"italic":0,"origin":"LEFT_BOTTOM","angle":360,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":-1,"specialColor":null}|
+{"type":"RULE_SELECTOR","ticket":1096301,"id":"[\"RULE_SELECTOR\",[\"NET\",\"$1N3\"]]"}||
